@@ -3,11 +3,11 @@
 [English](https://zengzichao.github.io/Rclade/README.EN.md) \|
 [中文](https://zengzichao.github.io/Rclade/README.CN.md)
 
-[![R
-package](https://img.shields.io/badge/R-package-blue.svg)](https://www.r-project.org/)
+[![R-CMD-check](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml)
 [![License:
-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.1.6-green.svg)](https://zengzichao.github.io/Rclade/)
+MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://zengzichao.github.io/Rclade/LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1.6-green.svg)](https://github.com/zengzichao/Rclade/releases)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6553-970X)
 
 > **Note:** Source code at <https://github.com/zengzichao/Rclade>;
 > please file issues at <https://github.com/zengzichao/Rclade/issues>.
@@ -21,7 +21,40 @@ studies**, enabling researchers to visualize taxonomic relationships
 across geological time scales (Ga/Ma) with automatic clade collapsing
 based on GTDB, Silva, or NCBI taxonomy.
 
+## Table of Contents
+
+- [Full Documentation](#full-documentation)
+- [Features](#features)
+- [Installation](#installation)
+- [Pipeline Overview](#pipeline-overview)
+- [Quick Start](#quick-start)
+- [Supported Taxonomy Formats](#supported-taxonomy-formats)
+- [Key Functions](#key-functions)
+- [Clade-specific Collapsing](#clade-specific-collapsing)
+- [Special Ancestral Node
+  Identifiers](#special-ancestral-node-identifiers)
+- [Multi-tree File Handling](#multi-tree-file-handling)
+- [External Taxonomy File](#external-taxonomy-file)
+- [Tree-Sequence Cross-Validation](#tree-sequence-cross-validation)
+- [CLI Reference](#cli-reference)
+- [`plot_timetree()` Parameters](#plot_timetree-parameters)
+- [Input/Output Formats](#inputoutput-formats)
+- [Standards Compliance](#standards-compliance)
+- [Exit Codes](#exit-codes)
+- [Troubleshooting](#troubleshooting)
+- [Real-time Logging](#real-time-logging)
+- [Self-test](#self-test)
+- [Performance](#performance)
+- [Dependencies](#dependencies)
+- [Citation](#citation)
+- [Contributing](#contributing)
+- [Contact & Maintainers](#contact--maintainers)
+- [License](#license)
+
 ## Full Documentation
+
+See [README.md](https://zengzichao.github.io/Rclade/README.md) for the
+full documentation map.
 
 An online pkgdown site (function reference, articles, news) is built
 from the `main` branch at <https://zengzichao.github.io/Rclade>.
@@ -36,6 +69,10 @@ in `inst/docs/`:
 - 函数参考（中文）：[inst/docs/cn/reference/index.md](https://zengzichao.github.io/Rclade/inst/docs/cn/reference/index.md)
 - Function reference (EN):
   [inst/docs/en/reference/index.md](https://zengzichao.github.io/Rclade/inst/docs/en/reference/index.md)
+- Documentation directory guide:
+  [inst/docs/README.md](https://zengzichao.github.io/Rclade/inst/docs/README.md)
+- Changelog:
+  [NEWS.EN.md](https://zengzichao.github.io/Rclade/NEWS.EN.md)
 
 ## Features
 

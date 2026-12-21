@@ -42,7 +42,7 @@ rclade_options(
 
 - taxonomy_format:
 
-  Character. One of "auto", "GTDB", "Silva", "NCBI", "embedded",
+  Character. One of "auto", "GTDB", "Silva", "NCBI", "custom_rank",
   "custom_regex".
 
 - add_timescale:
@@ -51,7 +51,8 @@ rclade_options(
 
 - timescale_mode:
 
-  Character. "radial", "linear", "none".
+  Character. "radial" (default), "linear", "none", "block", or
+  "background".
 
 - unit:
 

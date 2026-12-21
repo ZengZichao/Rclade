@@ -1,4 +1,9 @@
-# Rclade 1.1.6（2026-11-02）
+# Rclade 更新日志（中文）
+
+[English](https://zengzichao.github.io/Rclade/NEWS.EN.md) \|
+[中文](https://zengzichao.github.io/Rclade/NEWS.CN.md)
+
+## Rclade 1.1.6（2026-11-02）
 
 标签放置、HPD 渲染，以及新增的”只标注、不折叠”选项。
 
@@ -21,7 +26,7 @@
 - [`annotate_clade()`](https://zengzichao.github.io/Rclade/reference/annotate_clade.md)
   新增 `hjust`，便于调用者将较宽的标签右对齐。
 
-# Rclade 1.1.5（2026-09-15，CRAN 重新提交）
+## Rclade 1.1.5（2026-09-15，CRAN 重新提交）
 
 CRAN 重新提交。修复 CRAN 审阅人针对 1.1.4 提出的三个问题：
 
@@ -44,7 +49,7 @@ CRAN 重新提交。修复 CRAN 审阅人针对 1.1.4 提出的三个问题：
 
 相对 1.1.4 无包行为、导出或测试结果变更。
 
-# Rclade 1.1.4（2026-09-08，CRAN 重新提交）
+## Rclade 1.1.4（2026-09-08，CRAN 重新提交）
 
 CRAN 重新提交。修复了 CRAN incoming 预检（pre-test）针对 1.1.3 报告的 2
 个 WARNING 和 1 个 NOTE：
@@ -59,7 +64,7 @@ CRAN 重新提交。修复了 CRAN incoming 预检（pre-test）针对 1.1.3 报
 
 相对 1.1.3 无包代码、导出或行为变更。
 
-# Rclade 1.1.3（2026-09-07，CRAN 重新提交）
+## Rclade 1.1.3（2026-09-07，CRAN 重新提交）
 
 CRAN 重新提交。修复了 CRAN 审阅人（Uwe Ligges）针对 1.1.2 提出的问题：
 
@@ -70,7 +75,7 @@ CRAN 重新提交。修复了 CRAN 审阅人（Uwe Ligges）针对 1.1.2 提出�
 
 相对 1.1.2 无包代码、导出或行为变更。
 
-# Rclade 1.1.2（2026-09-04，CRAN 重新提交）
+## Rclade 1.1.2（2026-09-04，CRAN 重新提交）
 
 CRAN 重新提交。修复了 win-builder incoming 预检（pre-test）针对 1.1.1
 报告的两个 NOTE：
@@ -86,7 +91,7 @@ CRAN 重新提交。修复了 win-builder incoming 预检（pre-test）针对 1.
 
 相对 1.1.1 无包代码、导出或行为变更。
 
-# Rclade 1.1.1（2026-09-03，CRAN 重新提交）
+## Rclade 1.1.1（2026-09-03，CRAN 重新提交）
 
 CRAN 重新提交，修复了 1.0.0 版本审阅中的全部问题。
 
@@ -106,11 +111,11 @@ CRAN 重新提交，修复了 1.0.0 版本审阅中的全部问题。
   [`suppressMessages()`](https://rdrr.io/r/base/message.html) 抑制。
 - 通过转换示例格式解决了 `try-error in functionTree()` 问题。
 
-# Rclade 1.1.0（2026-08-26，修订版本）
+## Rclade 1.1.0（2026-08-26，修订版本）
 
 落实 2026-08-24
 独立投稿前审阅报告的全部代码级修复，含一项用户可见的行为变更。完整条目见
-NEWS.md，摘要：
+[NEWS.md](https://zengzichao.github.io/Rclade/NEWS.md)，摘要：
 
 - **破坏性变更**：`add_timescale = TRUE` 时 `unit`
   必须显式指定（移除了静默默认 `Ga` 并将枝长 ×1000
@@ -126,7 +131,7 @@ NEWS.md，摘要：
 - **CI 如实描述**：`deps-smoke` 不验证 DESCRIPTION
   版本下限；覆盖率为监控指标而非强制质量门。
 
-# Rclade 1.0.2（2026-08-22）
+## Rclade 1.0.2（2026-08-22）
 
 - **基准测试结果刷新**：所有基准测试均基于 v1.0.1
   代码库重新运行（其中包含 2026-08-16 的 Newick
@@ -143,7 +148,7 @@ NEWS.md，摘要：
 - 相对 1.0.1 无包代码变更；`DESCRIPTION` 与 `.zenodo.json`
   的版本号仅为归档而提升。
 
-# Rclade 1.0.1（2026-08-21）
+## Rclade 1.0.1（2026-08-21）
 
 - **评估数据**：新增 `evaluation/`
   目录，收录真实数据的解析准确率结果（`parsing_accuracy_real_data.csv`；完整的
@@ -153,9 +158,9 @@ NEWS.md，摘要：
 - 无包代码变更。`evaluation/` 通过 `.Rbuildignore` 排除在 R
   构建之外；`DESCRIPTION` 与 `.zenodo.json` 的版本号仅为归档而提升。
 
-# Rclade 1.0.0（2026-07-09，首个正式版本）
+## Rclade 1.0.0（2026-07-09，首个正式版本）
 
-## 健壮性与渲染修复（2026-08-16，随 Rclade 1.0.1 发布）
+### 健壮性与渲染修复（2026-08-16，随 Rclade 1.0.1 发布）
 
 - **折叠三角对齐修复**：当树中*所有*末端都被折叠时（如一次性折叠全部门级演化支），折叠三角形与所属演化支在水平方向错位。原因是
   `revts()`（时间轴反转）在折叠后被重复应用了一次——所有末端折叠掉之后
@@ -191,7 +196,7 @@ NEWS.md，摘要：
   `coord_cartesian(clip = "off")`（矩形），以免该坐标系覆盖极坐标 /
   deeptime 地质年代坐标系（T05）。
 
-## 清洁再分发（2026-08-13）
+### 清洁再分发（2026-08-13）
 
 - 移除所有内置第三方参考数据（`data-external/` 目录与 `inst/extdata/` 下
   GTDB 参考文件）及依赖 GTDB
@@ -200,7 +205,7 @@ NEWS.md，摘要：
   以移除对内置 GTDB
   数据的引用；将格式特定的基准测试辅助函数重命名为格式中立名称。
 
-## 许可与署名合规（2026-08-04，Rclade 1.0.1）
+### 许可与署名合规（2026-08-04，Rclade 1.0.1）
 
 - **许可证更正**：deeptime 的许可证在 Logo、CLI 帮助与 README
   中被错误标为 “MIT”，实为 GPL (\>= 3)；treeio 的许可证被错误标为
@@ -219,7 +224,7 @@ NEWS.md，摘要：
   的 Rd 新增 `\references{}` 段落，含 ggtree、deeptime 与 ape 的引用。
 - **版权头**：所有 R 源文件顶部均已带有版权与许可证声明。
 
-## 稿件审阅加固（2026-08-03，Rclade 1.0.1）
+### 稿件审阅加固（2026-08-03，Rclade 1.0.1）
 
 落实针对 1.0.0
 论文手稿的编辑/审阅意见（真实数据解析评估、统一基准测试协议）：
@@ -239,7 +244,7 @@ NEWS.md，摘要：
   3 次重复；修复 `baseline_manual_workflow.R` 中脆弱的
   [`regexpr()`](https://rdrr.io/r/base/grep.html) 写法。
 
-## 第二轮整改（2026-08-01，Rclade 1.0.1）
+### 第二轮整改（2026-08-01，Rclade 1.0.1）
 
 落实 `修改计划_Rclade_v1.0.0.md` 的遗留事项：
 
@@ -262,7 +267,7 @@ NEWS.md，摘要：
   `r-devtools`；README（中英）补充 lockfile
   可复现性说明；`tests/functional/` 的测试 ID 与注释全部译为英文。
 
-## 审阅后加固（2026-07-30，Rclade 1.0.1）
+### 审阅后加固（2026-07-30，Rclade 1.0.1）
 
 针对 1.0.0 论文与代码库的结构化编辑式审阅已全面落实（见项目工作区中的
 `主编审阅报告_Rclade_v1.0.0.md`）。用户可见的变更：
@@ -295,7 +300,7 @@ NEWS.md，摘要：
   `stop_on_failure = TRUE`，并新增声明最低依赖版本的作业；`codecov.yml`
   采用标准的 flags + status 结构。
 
-## 综述
+### 综述
 
 首个正式版本发布。将开发版 0.2.0
 系列功能整理为稳定发布，并同步更新论文手稿与项目代码：
@@ -309,7 +314,7 @@ NEWS.md，摘要：
 - 清理项目代码中的垃圾文件（`.DS_Store`、`tests/testthat/_problems/`、`tests/functional/output/`、空目录等）。
 - 修正手稿中的路径引用、版本表述及参考文献引用。
 
-## 项目整理
+### 项目整理
 
 - 删除不一致的
   `benchmark_results/benchmark_synthetic.csv`，保留实际引用的合并基准数据。
@@ -318,7 +323,7 @@ NEWS.md，摘要：
 - 从 `.Rbuildignore` / `.gitignore`
   层面确保测试输出与调试产物不会被误打包。
 
-## 兼容性与文档修复
+### 兼容性与文档修复
 
 - 修复 ggplot2 4.x 下地质时间轴不渲染的问题：`coord_geo` /
   `coord_geo_radial` 现以 `clip = "off"` 应用，且在启用时间轴时不再被
@@ -332,9 +337,9 @@ NEWS.md，摘要：
 
 ------------------------------------------------------------------------
 
-# Rclade 0.2.0.9000（开发中）
+## Rclade 0.2.0.9000（开发中）
 
-## 修复
+### 修复
 
 - **环形布局渲染方向修正（2026-07-25）**：[`add_clip_off()`](https://zengzichao.github.io/Rclade/reference/add_clip_off.md)
   中环形布局（circular）代码路径的 `coord_polar` 参数与 ggtree
@@ -490,7 +495,7 @@ NEWS.md，摘要：
   130；[`run_rclade_cli()`](https://zengzichao.github.io/Rclade/reference/run_rclade_cli.md)
   内部已改用 `tryCatch` 捕获中断，理论上也会返回 130
 
-## 开发规范对齐修复（2026-07-02）
+### 开发规范对齐修复（2026-07-02）
 
 依据《开发要求-通用》规范文档，补齐以下缺失能力：
 
@@ -535,11 +540,11 @@ NEWS.md，摘要：
 - **文档同步**：README.CN.md / README.EN.md / man/\*.Rd
   全部同步更新新增功能说明。
 
-# Rclade 0.2.0（2026-06-12）
+## Rclade 0.2.0（2026-06-12）
 
-## 新功能
+### 新功能
 
-### 多树处理
+#### 多树处理
 
 - **智能多树检测**：自动检测包含多棵树的文件
 - **用户可控行为**：检测到多棵树时，给出信息性错误并提示用户指定处理方式
@@ -548,7 +553,7 @@ NEWS.md，摘要：
 - **批量输出**：使用 `--multi_tree_mode all`
   时，输出文件自动附加树索引后缀
 
-### 增强的输入验证
+#### 增强的输入验证
 
 - **深度 Newick
   语法验证**：括号平衡、负枝长检测（CRITICAL）、空节点名、重复节点名、分号结尾检查
@@ -558,7 +563,7 @@ NEWS.md，摘要：
   检查（ERROR，终止）、字母表自动检测（DNA/RNA/protein）、非法字符定位（行号）、比对长度一致性检查
 - **格式自动检测**：通过扩展名和内容检测树格式（Newick/Nexus/BEAST）和序列格式（FASTA/FASTQ）
 
-### 双格式分类学解析
+#### 双格式分类学解析
 
 - **格式 A（嵌入式）**：`_d_Bacteria_p_Cyanobacteriota_...`，使用 `_X_`
   分隔符
@@ -571,7 +576,7 @@ NEWS.md，摘要：
 - **可配置阶元**：通过 `--taxonomy_levels` 支持扩展阶元（kingdom
   `_k_`、subspecies `_ss_`）
 
-### 跨平台与编码鲁棒性
+#### 跨平台与编码鲁棒性
 
 - **显式 UTF-8**：所有文件读写使用
   `encoding="UTF-8"`，编码问题时有回退和 WARNING
@@ -585,7 +590,7 @@ NEWS.md，摘要：
   [`managed_tempdir()`](https://zengzichao.github.io/Rclade/reference/managed_tempdir.md)
   自动清理
 
-### 优雅中断处理
+#### 优雅中断处理
 
 - **SIGINT (Ctrl+C) 支持**：捕获中断信号、报告进度、清理资源
 - **进度报告**：中断时显示已完成/总数和已用时间
@@ -594,7 +599,7 @@ NEWS.md，摘要：
   为多树处理提供优雅终止
 - **退出码**：用户中断时返回退出码 130（标准 Unix 约定）
 
-### 对抗性输入防护
+#### 对抗性输入防护
 
 - **恶意符号注入**：检测节点名中的控制字符（`\x00-\x1f`）和 Unicode BiDi
   标记（`\u202E` 等），以 ERROR 拒绝
@@ -603,7 +608,7 @@ NEWS.md，摘要：
   d\_\_B;p\_\_A）
 - **空文件拒绝**：0 字节树/序列文件触发 CRITICAL 错误并终止
 
-### 实时日志系统
+#### 实时日志系统
 
 - **带时间戳输出**：每条日志消息包含时间戳和已用时间
 - **步骤跟踪**：多步骤操作显示 \[step/total\] 进度
@@ -611,7 +616,7 @@ NEWS.md，摘要：
 - **纯文本输出**：无 ANSI 颜色或特殊 Unicode 字符
 - **性能计时器**：内置计时函数用于性能测试
 
-### 增强的 CLI 接口
+#### 增强的 CLI 接口
 
 - **标准参数解析**：使用 optparse 库进行稳健的参数处理
 - **完整帮助系统**：`-h/--help` 输出所有参数、默认值和用法示例
@@ -619,35 +624,35 @@ NEWS.md，摘要：
 - **参数验证**：输入文件存在性检查、枚举值验证、数值范围检查
 - **详细错误信息**：无效参数给出清晰错误信息
 
-### 外部分类学文件支持
+#### 外部分类学文件支持
 
 - **基于文件的分类学**：从外部 TSV/CSV 文件读取分类学信息
 - **优先级控制**：选择文件分类学覆盖或补充标签解析
 - **质量报告**：扩展函数
   [`summarize_taxonomy_quality_with_file()`](https://zengzichao.github.io/Rclade/reference/summarize_taxonomy_quality_with_file.md)
 
-### 特殊祖先节点标识符
+#### 特殊祖先节点标识符
 
 - **LUCA**：最后通用共同祖先（Bacteria 和 Archaea 的 MRCA）
 - **LACA**：最后古菌共同祖先
 - **LBCA**：最后细菌共同祖先
 - **单系性检查**：验证这些分类群是否为单系群
 
-### 单系性验证
+#### 单系性验证
 
 - **自动单系性检查**：按阶元折叠前，先检查每组是否为单系群
 - **非单系群跳过**：非单系群以信息性警告跳过
 - **外来末端识别**：警告信息包含 MRCA
   演化支内不属于该组的外来末端数量和名称
 
-## 改进
+### 改进
 
 - **ASCII 艺术 Logo**：启动时显示风格化 Logo（无 Unicode/emoji）
 - **更好的错误信息**：多树文件的错误信息更具信息性
 - **CLI 增强**：新增多树处理和日志级别控制命令行选项
 - **示例树改进**：示例树在所有阶元上具有正确的单系群
 
-## 修复
+### 修复
 
 - 修复多树处理，使其正确中断并请求用户指定
 - 修复 CLI `--help`/`--version` 调用
@@ -657,11 +662,11 @@ NEWS.md，摘要：
   [`tidytree::as_tibble()`](https://tibble.tidyverse.org/reference/as_tibble.html)
   产生的 `Invalid edge matrix` 警告
 
-## 新增导出函数
+### 新增导出函数
 
 - [`detect_taxonomy_format()`](https://zengzichao.github.io/Rclade/reference/detect_taxonomy_format.md)：检测分类标签格式（GTDB/Silva/NCBI/嵌入式），现可直接调用
 
-## 依赖
+### 依赖
 
 **必需**：ape (\>= 5.0)、ggtree (\>= 4.0.0)、deeptime (\>= 1.0)、ggplot2
 (\>= 3.5)、stringr (\>= 1.5)、tidytree (\>= 0.4)
@@ -672,11 +677,11 @@ UI）、optparse（CLI）
 
 ------------------------------------------------------------------------
 
-# Rclade 0.1.0（2026-05-07）
+## Rclade 0.1.0（2026-05-07）
 
-## 初始发布
+### 初始发布
 
-### 核心功能
+#### 核心功能
 
 - **自动分类标签解析**：支持 GTDB、Silva、NCBI、custom_rank 和
   custom_regex 格式
@@ -686,7 +691,7 @@ UI）、optparse（CLI）
 - **色盲友好调色板**：默认 viridis，回退链（viridis -\> hcl.colors -\>
   rainbow）
 
-### 可视化功能
+#### 可视化功能
 
 - **节点支持值显示**：兼容 BEAST2/IQ-TREE posterior/bootstrap 值
 - **HPD 区间可视化**：显示最高后验密度区间
@@ -696,19 +701,19 @@ UI）、optparse（CLI）
   实现高质量输出
 - **多种布局**：矩形和环形树布局
 
-### 输入/输出
+#### 输入/输出
 
 - **多种输入格式**：Newick (.nwk/.tre)、Nexus (.nexus/.nex)、treedata
   对象
 - **多种输出格式**：PDF、PNG、TIFF、SVG、EPS
 - **批量处理**：带进度跟踪的目录批量处理
 
-### 用户接口
+#### 用户接口
 
 - **CLI 接口**：通过 optparse 实现的全功能命令行接口
 - **Shiny Web 接口**：交互式 Web 可视化
 
-### 质量与可重复性
+#### 质量与可重复性
 
 - **输入验证**：全面的参数检查和单位合理性测试
 - **会话信息导出**：[`save_session_info()`](https://zengzichao.github.io/Rclade/reference/save_session_info.md)
@@ -716,11 +721,11 @@ UI）、optparse（CLI）
 - **分类学质量报告**：[`summarize_taxonomy_quality()`](https://zengzichao.github.io/Rclade/reference/summarize_taxonomy_quality.md)
   用于标签解析诊断
 
-## 已知限制
+### 已知限制
 
 - NCBI 分类解析使用基于位置的阶元映射，非标准谱系可能产生偏移
 
-## 依赖
+### 依赖
 
 **必需**：ape (\>= 5.0)、ggtree (\>= 4.0.0)、deeptime (\>= 1.0)、ggplot2
 (\>= 3.5)、stringr (\>= 1.5)、tidytree (\>= 0.4)

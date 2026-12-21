@@ -3,11 +3,11 @@
 [English](https://zengzichao.github.io/Rclade/README.EN.md) \|
 [中文](https://zengzichao.github.io/Rclade/README.CN.md)
 
-[![R
-包](https://img.shields.io/badge/R-%E5%8C%85-blue.svg)](https://www.r-project.org/)
-[![许可证:
-MIT](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.1.6-green.svg)](https://zengzichao.github.io/Rclade/)
+[![R-CMD-check](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml)
+[![License:
+MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://zengzichao.github.io/Rclade/LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1.6-green.svg)](https://github.com/zengzichao/Rclade/releases)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6553-970X)
 
 > **说明：** GitHub 仓库位于
 > [https://github.com/zengzichao/Rclade，问题反馈请提交至](https://github.com/zengzichao/Rclade%EF%BC%8C%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88%E8%AF%B7%E6%8F%90%E4%BA%A4%E8%87%B3)
@@ -18,7 +18,39 @@ Rclade
 提供单函数调用的大型系统发育树自动折叠与地质时间轴可视化流水线。专为**深时系统发育组学**和**微生物进化研究**设计，支持在地质时间轴（Ga/Ma）上可视化分类学关系，基于
 GTDB、Silva 或 NCBI 分类系统自动折叠演化支（clade）。
 
+## 目录
+
+- [详细文档](#%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3)
+- [功能特性](#%E5%8A%9F%E8%83%BD%E7%89%B9%E6%80%A7)
+- [安装](#%E5%AE%89%E8%A3%85)
+- [流程概览](#%E6%B5%81%E7%A8%8B%E6%A6%82%E8%A7%88)
+- [快速开始](#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+- [支持的分类标签格式](#%E6%94%AF%E6%8C%81%E7%9A%84%E5%88%86%E7%B1%BB%E6%A0%87%E7%AD%BE%E6%A0%BC%E5%BC%8F)
+- [核心函数](#%E6%A0%B8%E5%BF%83%E5%87%BD%E6%95%B0)
+- [指定演化支折叠](#%E6%8C%87%E5%AE%9A%E6%BC%94%E5%8C%96%E6%94%AF%E6%8A%98%E5%8F%A0)
+- [特殊祖先节点标识符](#%E7%89%B9%E6%AE%8A%E7%A5%96%E5%85%88%E8%8A%82%E7%82%B9%E6%A0%87%E8%AF%86%E7%AC%A6)
+- [多树文件处理](#%E5%A4%9A%E6%A0%91%E6%96%87%E4%BB%B6%E5%A4%84%E7%90%86)
+- [外部分类学文件](#%E5%A4%96%E9%83%A8%E5%88%86%E7%B1%BB%E5%AD%A6%E6%96%87%E4%BB%B6)
+- [树-序列交叉验证](#%E6%A0%91-%E5%BA%8F%E5%88%97%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81)
+- [命令行参考](#%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E8%80%83)
+- [`plot_timetree()` 参数表](#plot_timetree-%E5%8F%82%E6%95%B0%E8%A1%A8)
+- [输入/输出格式](#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F)
+- [标准合规](#%E6%A0%87%E5%87%86%E5%90%88%E8%A7%84)
+- [退出码](#%E9%80%80%E5%87%BA%E7%A0%81)
+- [故障排查](#%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5)
+- [实时日志系统](#%E5%AE%9E%E6%97%B6%E6%97%A5%E5%BF%97%E7%B3%BB%E7%BB%9F)
+- [自检模式](#%E8%87%AA%E6%A3%80%E6%A8%A1%E5%BC%8F)
+- [性能基准](#%E6%80%A7%E8%83%BD%E5%9F%BA%E5%87%86)
+- [依赖](#%E4%BE%9D%E8%B5%96)
+- [引用](#%E5%BC%95%E7%94%A8)
+- [贡献指南](#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)
+- [联系方式与维护者](#%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E4%B8%8E%E7%BB%B4%E6%8A%A4%E8%80%85)
+- [许可证](#%E8%AE%B8%E5%8F%AF%E8%AF%81)
+
 ## 详细文档
+
+文档体系的完整地图见根目录
+[README.md](https://zengzichao.github.io/Rclade/README.md)。
 
 在线 pkgdown 文档站（函数参考、文章、更新日志）由 `main`
 分支自动构建：<https://zengzichao.github.io/Rclade>。
@@ -33,6 +65,8 @@ GTDB、Silva 或 NCBI 分类系统自动折叠演化支（clade）。
 - 函数参考（中文）：[inst/docs/cn/reference/index.md](https://zengzichao.github.io/Rclade/inst/docs/cn/reference/index.md)
 - Function reference
   (EN)：[inst/docs/en/reference/index.md](https://zengzichao.github.io/Rclade/inst/docs/en/reference/index.md)
+- 文档目录说明：[inst/docs/README.md](https://zengzichao.github.io/Rclade/inst/docs/README.md)
+- 更新日志：[NEWS.CN.md](https://zengzichao.github.io/Rclade/NEWS.CN.md)
 
 ## 功能特性
 

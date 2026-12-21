@@ -18,54 +18,54 @@ p <- plot_timetree(example_tree, rank = "phylum",
 #> ============================================================
 #>            Rclade: Phylogenetic Tree Visualization
 #> ============================================================
-#> 2026-11-16T06:22:52.833+00:00 | INFO     | Starting plot_timetree pipeline
-#> 2026-11-16T06:22:52.834+00:00 | INFO     | Tree input               : phylo object
-#> 2026-11-16T06:22:52.834+00:00 | INFO     | Rank                     : phylum
-#> 2026-11-16T06:22:52.835+00:00 | INFO     | Layout                   : rectangular
-#> 2026-11-16T06:22:52.835+00:00 | INFO     | Unit                     : auto
-#> 2026-11-16T06:22:52.836+00:00 | INFO     | Step 1/7: Input validation and reading
+#> 2026-12-21T06:15:55.979+00:00 | INFO     | Starting plot_timetree pipeline
+#> 2026-12-21T06:15:55.980+00:00 | INFO     | Tree input               : phylo object
+#> 2026-12-21T06:15:55.980+00:00 | INFO     | Rank                     : phylum
+#> 2026-12-21T06:15:55.980+00:00 | INFO     | Layout                   : rectangular
+#> 2026-12-21T06:15:55.981+00:00 | INFO     | Unit                     : auto
+#> 2026-12-21T06:15:55.981+00:00 | INFO     | Step 1/7: Input validation and reading
 #> 
 #>   --------------------------------------------------
 #>   >> Input Validation
 #>   --------------------------------------------------
-#> 2026-11-16T06:22:52.837+00:00 | INFO     | Tips                     : 50
-#> 2026-11-16T06:22:52.837+00:00 | INFO     | Internal nodes           : 49
-#> 2026-11-16T06:22:52.838+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
-#> 2026-11-16T06:22:52.839+00:00 | INFO     | Input validation passed
-#> 2026-11-16T06:22:52.839+00:00 | INFO     | Timer 'input_reading': 3 ms
-#> 2026-11-16T06:22:52.839+00:00 | INFO     | Step 2/7: Taxonomy parsing
-#> 2026-11-16T06:22:52.840+00:00 | INFO     | Using rank-based taxonomy: phylum
-#> 2026-11-16T06:22:52.847+00:00 | INFO     | Detected format          : GTDB
-#> 2026-11-16T06:22:52.847+00:00 | INFO     | Groups found             : 5
-#> 2026-11-16T06:22:52.847+00:00 | INFO     | Timer 'taxonomy_parsing': 8 ms
-#> 2026-11-16T06:22:52.848+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
-#> 2026-11-16T06:22:52.848+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
-#> 2026-11-16T06:22:52.851+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
-#> 2026-11-16T06:22:52.852+00:00 | INFO     | Valid MRCA nodes         : 5
-#> 2026-11-16T06:22:52.852+00:00 | INFO     | Timer 'mrca_computation': 4 ms
-#> 2026-11-16T06:22:53.650+00:00 | INFO     | Step 4/7: Color generation
-#> 2026-11-16T06:22:53.656+00:00 | INFO     | Color palette            : viridis
-#> 2026-11-16T06:22:53.657+00:00 | INFO     | Step 5/7: Tree rendering
+#> 2026-12-21T06:15:55.983+00:00 | INFO     | Tips                     : 50
+#> 2026-12-21T06:15:55.983+00:00 | INFO     | Internal nodes           : 49
+#> 2026-12-21T06:15:55.983+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
+#> 2026-12-21T06:15:55.984+00:00 | INFO     | Input validation passed
+#> 2026-12-21T06:15:55.984+00:00 | INFO     | Timer 'input_reading': 2 ms
+#> 2026-12-21T06:15:55.985+00:00 | INFO     | Step 2/7: Taxonomy parsing
+#> 2026-12-21T06:15:55.985+00:00 | INFO     | Using rank-based taxonomy: phylum
+#> 2026-12-21T06:15:55.991+00:00 | INFO     | Detected format          : GTDB
+#> 2026-12-21T06:15:55.992+00:00 | INFO     | Groups found             : 5
+#> 2026-12-21T06:15:55.992+00:00 | INFO     | Timer 'taxonomy_parsing': 7 ms
+#> 2026-12-21T06:15:55.992+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
+#> 2026-12-21T06:15:55.993+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
+#> 2026-12-21T06:15:55.995+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
+#> 2026-12-21T06:15:55.996+00:00 | INFO     | Valid MRCA nodes         : 5
+#> 2026-12-21T06:15:55.996+00:00 | INFO     | Timer 'mrca_computation': 4 ms
+#> 2026-12-21T06:15:56.614+00:00 | INFO     | Step 4/7: Color generation
+#> 2026-12-21T06:15:56.619+00:00 | INFO     | Color palette            : viridis
+#> 2026-12-21T06:15:56.620+00:00 | INFO     | Step 5/7: Tree rendering
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
-#> 2026-11-16T06:22:53.843+00:00 | INFO     | Collapsing 5 clades...
-#> 2026-11-16T06:22:53.871+00:00 | INFO     | Clade collapse complete
-#> 2026-11-16T06:22:53.872+00:00 | INFO     | Timer 'tree_rendering': 214 ms
-#> 2026-11-16T06:22:53.873+00:00 | INFO     | Step 6/7: Timescale integration
+#> 2026-12-21T06:15:56.767+00:00 | INFO     | Collapsing 5 clades...
+#> 2026-12-21T06:15:56.793+00:00 | INFO     | Clade collapse complete
+#> 2026-12-21T06:15:56.793+00:00 | INFO     | Timer 'tree_rendering': 173 ms
+#> 2026-12-21T06:15:56.794+00:00 | INFO     | Step 6/7: Timescale integration
 #> 
 #> ============================================================
 #>                       Pipeline Complete
 #> ============================================================
-#> 2026-11-16T06:22:53.956+00:00 | INFO     |   Tips                        : 50
-#> 2026-11-16T06:22:53.956+00:00 | INFO     |   Groups parsed               : 5
-#> 2026-11-16T06:22:53.957+00:00 | INFO     |   Groups collapsed            : 5
-#> 2026-11-16T06:22:53.957+00:00 | INFO     |   Singleton groups            : 0
-#> 2026-11-16T06:22:53.957+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
-#> 2026-11-16T06:22:53.957+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
-#> 2026-11-16T06:22:53.958+00:00 | INFO     |   Taxonomy format             : GTDB
-#> 2026-11-16T06:22:53.958+00:00 | INFO     |   Layout                      : rectangular
-#> 2026-11-16T06:22:53.958+00:00 | INFO     |   Timescale                   : disabled
-#> 2026-11-16T06:22:53.958+00:00 | INFO     | plot_timetree completed successfully
+#> 2026-12-21T06:15:56.856+00:00 | INFO     |   Tips                        : 50
+#> 2026-12-21T06:15:56.857+00:00 | INFO     |   Groups parsed               : 5
+#> 2026-12-21T06:15:56.857+00:00 | INFO     |   Groups collapsed            : 5
+#> 2026-12-21T06:15:56.857+00:00 | INFO     |   Singleton groups            : 0
+#> 2026-12-21T06:15:56.857+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
+#> 2026-12-21T06:15:56.858+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
+#> 2026-12-21T06:15:56.858+00:00 | INFO     |   Taxonomy format             : GTDB
+#> 2026-12-21T06:15:56.858+00:00 | INFO     |   Layout                      : rectangular
+#> 2026-12-21T06:15:56.858+00:00 | INFO     |   Timescale                   : disabled
+#> 2026-12-21T06:15:56.859+00:00 | INFO     | plot_timetree completed successfully
 print(p)
 ```
 
@@ -85,54 +85,54 @@ p <- plot_timetree(example_tree, rank = "phylum",
 #> ============================================================
 #>            Rclade: Phylogenetic Tree Visualization
 #> ============================================================
-#> 2026-11-16T06:22:54.393+00:00 | INFO     | Starting plot_timetree pipeline
-#> 2026-11-16T06:22:54.394+00:00 | INFO     | Tree input               : phylo object
-#> 2026-11-16T06:22:54.394+00:00 | INFO     | Rank                     : phylum
-#> 2026-11-16T06:22:54.394+00:00 | INFO     | Layout                   : rectangular
-#> 2026-11-16T06:22:54.395+00:00 | INFO     | Unit                     : auto
-#> 2026-11-16T06:22:54.395+00:00 | INFO     | Step 1/7: Input validation and reading
+#> 2026-12-21T06:15:57.383+00:00 | INFO     | Starting plot_timetree pipeline
+#> 2026-12-21T06:15:57.384+00:00 | INFO     | Tree input               : phylo object
+#> 2026-12-21T06:15:57.384+00:00 | INFO     | Rank                     : phylum
+#> 2026-12-21T06:15:57.384+00:00 | INFO     | Layout                   : rectangular
+#> 2026-12-21T06:15:57.384+00:00 | INFO     | Unit                     : auto
+#> 2026-12-21T06:15:57.385+00:00 | INFO     | Step 1/7: Input validation and reading
 #> 
 #>   --------------------------------------------------
 #>   >> Input Validation
 #>   --------------------------------------------------
-#> 2026-11-16T06:22:54.396+00:00 | INFO     | Tips                     : 50
-#> 2026-11-16T06:22:54.396+00:00 | INFO     | Internal nodes           : 49
-#> 2026-11-16T06:22:54.396+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
-#> 2026-11-16T06:22:54.397+00:00 | INFO     | Input validation passed
-#> 2026-11-16T06:22:54.397+00:00 | INFO     | Timer 'input_reading': 2 ms
-#> 2026-11-16T06:22:54.398+00:00 | INFO     | Step 2/7: Taxonomy parsing
-#> 2026-11-16T06:22:54.398+00:00 | INFO     | Using rank-based taxonomy: phylum
-#> 2026-11-16T06:22:54.404+00:00 | INFO     | Detected format          : GTDB
-#> 2026-11-16T06:22:54.404+00:00 | INFO     | Groups found             : 5
-#> 2026-11-16T06:22:54.405+00:00 | INFO     | Timer 'taxonomy_parsing': 7 ms
-#> 2026-11-16T06:22:54.405+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
-#> 2026-11-16T06:22:54.405+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
-#> 2026-11-16T06:22:54.407+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
-#> 2026-11-16T06:22:54.408+00:00 | INFO     | Valid MRCA nodes         : 5
-#> 2026-11-16T06:22:54.408+00:00 | INFO     | Timer 'mrca_computation': 3 ms
-#> 2026-11-16T06:22:54.409+00:00 | INFO     | Step 4/7: Color generation
-#> 2026-11-16T06:22:54.410+00:00 | INFO     | Color palette            : viridis
-#> 2026-11-16T06:22:54.410+00:00 | INFO     | Step 5/7: Tree rendering
+#> 2026-12-21T06:15:57.386+00:00 | INFO     | Tips                     : 50
+#> 2026-12-21T06:15:57.386+00:00 | INFO     | Internal nodes           : 49
+#> 2026-12-21T06:15:57.386+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
+#> 2026-12-21T06:15:57.387+00:00 | INFO     | Input validation passed
+#> 2026-12-21T06:15:57.387+00:00 | INFO     | Timer 'input_reading': 2 ms
+#> 2026-12-21T06:15:57.387+00:00 | INFO     | Step 2/7: Taxonomy parsing
+#> 2026-12-21T06:15:57.388+00:00 | INFO     | Using rank-based taxonomy: phylum
+#> 2026-12-21T06:15:57.393+00:00 | INFO     | Detected format          : GTDB
+#> 2026-12-21T06:15:57.394+00:00 | INFO     | Groups found             : 5
+#> 2026-12-21T06:15:57.394+00:00 | INFO     | Timer 'taxonomy_parsing': 6 ms
+#> 2026-12-21T06:15:57.394+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
+#> 2026-12-21T06:15:57.395+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
+#> 2026-12-21T06:15:57.397+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
+#> 2026-12-21T06:15:57.397+00:00 | INFO     | Valid MRCA nodes         : 5
+#> 2026-12-21T06:15:57.397+00:00 | INFO     | Timer 'mrca_computation': 3 ms
+#> 2026-12-21T06:15:57.398+00:00 | INFO     | Step 4/7: Color generation
+#> 2026-12-21T06:15:57.399+00:00 | INFO     | Color palette            : viridis
+#> 2026-12-21T06:15:57.400+00:00 | INFO     | Step 5/7: Tree rendering
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
-#> 2026-11-16T06:22:54.512+00:00 | INFO     | Collapsing 5 clades...
-#> 2026-11-16T06:22:54.538+00:00 | INFO     | Clade collapse complete
-#> 2026-11-16T06:22:54.538+00:00 | INFO     | Timer 'tree_rendering': 128 ms
-#> 2026-11-16T06:22:54.539+00:00 | INFO     | Step 6/7: Timescale integration
+#> 2026-12-21T06:15:57.490+00:00 | INFO     | Collapsing 5 clades...
+#> 2026-12-21T06:15:57.516+00:00 | INFO     | Clade collapse complete
+#> 2026-12-21T06:15:57.516+00:00 | INFO     | Timer 'tree_rendering': 116 ms
+#> 2026-12-21T06:15:57.517+00:00 | INFO     | Step 6/7: Timescale integration
 #> 
 #> ============================================================
 #>                       Pipeline Complete
 #> ============================================================
-#> 2026-11-16T06:22:54.613+00:00 | INFO     |   Tips                        : 50
-#> 2026-11-16T06:22:54.614+00:00 | INFO     |   Groups parsed               : 5
-#> 2026-11-16T06:22:54.614+00:00 | INFO     |   Groups collapsed            : 5
-#> 2026-11-16T06:22:54.614+00:00 | INFO     |   Singleton groups            : 0
-#> 2026-11-16T06:22:54.615+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
-#> 2026-11-16T06:22:54.615+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
-#> 2026-11-16T06:22:54.615+00:00 | INFO     |   Taxonomy format             : GTDB
-#> 2026-11-16T06:22:54.615+00:00 | INFO     |   Layout                      : rectangular
-#> 2026-11-16T06:22:54.616+00:00 | INFO     |   Timescale                   : disabled
-#> 2026-11-16T06:22:54.616+00:00 | INFO     | plot_timetree completed successfully
+#> 2026-12-21T06:15:57.569+00:00 | INFO     |   Tips                        : 50
+#> 2026-12-21T06:15:57.569+00:00 | INFO     |   Groups parsed               : 5
+#> 2026-12-21T06:15:57.569+00:00 | INFO     |   Groups collapsed            : 5
+#> 2026-12-21T06:15:57.570+00:00 | INFO     |   Singleton groups            : 0
+#> 2026-12-21T06:15:57.570+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
+#> 2026-12-21T06:15:57.570+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
+#> 2026-12-21T06:15:57.570+00:00 | INFO     |   Taxonomy format             : GTDB
+#> 2026-12-21T06:15:57.571+00:00 | INFO     |   Layout                      : rectangular
+#> 2026-12-21T06:15:57.571+00:00 | INFO     |   Timescale                   : disabled
+#> 2026-12-21T06:15:57.571+00:00 | INFO     | plot_timetree completed successfully
 print(p)
 ```
 
@@ -151,54 +151,54 @@ p <- plot_timetree(example_tree, rank = "phylum",
 #> ============================================================
 #>            Rclade: Phylogenetic Tree Visualization
 #> ============================================================
-#> 2026-11-16T06:22:55.136+00:00 | INFO     | Starting plot_timetree pipeline
-#> 2026-11-16T06:22:55.136+00:00 | INFO     | Tree input               : phylo object
-#> 2026-11-16T06:22:55.136+00:00 | INFO     | Rank                     : phylum
-#> 2026-11-16T06:22:55.137+00:00 | INFO     | Layout                   : rectangular
-#> 2026-11-16T06:22:55.137+00:00 | INFO     | Unit                     : auto
-#> 2026-11-16T06:22:55.137+00:00 | INFO     | Step 1/7: Input validation and reading
+#> 2026-12-21T06:15:58.038+00:00 | INFO     | Starting plot_timetree pipeline
+#> 2026-12-21T06:15:58.038+00:00 | INFO     | Tree input               : phylo object
+#> 2026-12-21T06:15:58.038+00:00 | INFO     | Rank                     : phylum
+#> 2026-12-21T06:15:58.039+00:00 | INFO     | Layout                   : rectangular
+#> 2026-12-21T06:15:58.039+00:00 | INFO     | Unit                     : auto
+#> 2026-12-21T06:15:58.039+00:00 | INFO     | Step 1/7: Input validation and reading
 #> 
 #>   --------------------------------------------------
 #>   >> Input Validation
 #>   --------------------------------------------------
-#> 2026-11-16T06:22:55.138+00:00 | INFO     | Tips                     : 50
-#> 2026-11-16T06:22:55.138+00:00 | INFO     | Internal nodes           : 49
-#> 2026-11-16T06:22:55.139+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
-#> 2026-11-16T06:22:55.139+00:00 | INFO     | Input validation passed
-#> 2026-11-16T06:22:55.140+00:00 | INFO     | Timer 'input_reading': 2 ms
-#> 2026-11-16T06:22:55.140+00:00 | INFO     | Step 2/7: Taxonomy parsing
-#> 2026-11-16T06:22:55.141+00:00 | INFO     | Using rank-based taxonomy: phylum
-#> 2026-11-16T06:22:55.147+00:00 | INFO     | Detected format          : GTDB
-#> 2026-11-16T06:22:55.147+00:00 | INFO     | Groups found             : 5
-#> 2026-11-16T06:22:55.148+00:00 | INFO     | Timer 'taxonomy_parsing': 7 ms
-#> 2026-11-16T06:22:55.148+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
-#> 2026-11-16T06:22:55.148+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
-#> 2026-11-16T06:22:55.150+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
-#> 2026-11-16T06:22:55.151+00:00 | INFO     | Valid MRCA nodes         : 5
-#> 2026-11-16T06:22:55.151+00:00 | INFO     | Timer 'mrca_computation': 3 ms
-#> 2026-11-16T06:22:55.152+00:00 | INFO     | Step 4/7: Color generation
-#> 2026-11-16T06:22:55.153+00:00 | INFO     | Color palette            : viridis
-#> 2026-11-16T06:22:55.153+00:00 | INFO     | Step 5/7: Tree rendering
+#> 2026-12-21T06:15:58.040+00:00 | INFO     | Tips                     : 50
+#> 2026-12-21T06:15:58.040+00:00 | INFO     | Internal nodes           : 49
+#> 2026-12-21T06:15:58.041+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
+#> 2026-12-21T06:15:58.041+00:00 | INFO     | Input validation passed
+#> 2026-12-21T06:15:58.042+00:00 | INFO     | Timer 'input_reading': 2 ms
+#> 2026-12-21T06:15:58.042+00:00 | INFO     | Step 2/7: Taxonomy parsing
+#> 2026-12-21T06:15:58.042+00:00 | INFO     | Using rank-based taxonomy: phylum
+#> 2026-12-21T06:15:58.048+00:00 | INFO     | Detected format          : GTDB
+#> 2026-12-21T06:15:58.048+00:00 | INFO     | Groups found             : 5
+#> 2026-12-21T06:15:58.049+00:00 | INFO     | Timer 'taxonomy_parsing': 6 ms
+#> 2026-12-21T06:15:58.049+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
+#> 2026-12-21T06:15:58.049+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
+#> 2026-12-21T06:15:58.051+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
+#> 2026-12-21T06:15:58.052+00:00 | INFO     | Valid MRCA nodes         : 5
+#> 2026-12-21T06:15:58.052+00:00 | INFO     | Timer 'mrca_computation': 3 ms
+#> 2026-12-21T06:15:58.052+00:00 | INFO     | Step 4/7: Color generation
+#> 2026-12-21T06:15:58.054+00:00 | INFO     | Color palette            : viridis
+#> 2026-12-21T06:15:58.054+00:00 | INFO     | Step 5/7: Tree rendering
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
-#> 2026-11-16T06:22:55.266+00:00 | INFO     | Collapsing 5 clades...
-#> 2026-11-16T06:22:55.301+00:00 | INFO     | Clade collapse complete
-#> 2026-11-16T06:22:55.302+00:00 | INFO     | Timer 'tree_rendering': 148 ms
-#> 2026-11-16T06:22:55.302+00:00 | INFO     | Step 6/7: Timescale integration
+#> 2026-12-21T06:15:58.144+00:00 | INFO     | Collapsing 5 clades...
+#> 2026-12-21T06:15:58.170+00:00 | INFO     | Clade collapse complete
+#> 2026-12-21T06:15:58.171+00:00 | INFO     | Timer 'tree_rendering': 116 ms
+#> 2026-12-21T06:15:58.171+00:00 | INFO     | Step 6/7: Timescale integration
 #> 
 #> ============================================================
 #>                       Pipeline Complete
 #> ============================================================
-#> 2026-11-16T06:22:55.375+00:00 | INFO     |   Tips                        : 50
-#> 2026-11-16T06:22:55.375+00:00 | INFO     |   Groups parsed               : 5
-#> 2026-11-16T06:22:55.375+00:00 | INFO     |   Groups collapsed            : 5
-#> 2026-11-16T06:22:55.376+00:00 | INFO     |   Singleton groups            : 0
-#> 2026-11-16T06:22:55.376+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
-#> 2026-11-16T06:22:55.376+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
-#> 2026-11-16T06:22:55.376+00:00 | INFO     |   Taxonomy format             : GTDB
-#> 2026-11-16T06:22:55.377+00:00 | INFO     |   Layout                      : rectangular
-#> 2026-11-16T06:22:55.377+00:00 | INFO     |   Timescale                   : disabled
-#> 2026-11-16T06:22:55.377+00:00 | INFO     | plot_timetree completed successfully
+#> 2026-12-21T06:15:58.223+00:00 | INFO     |   Tips                        : 50
+#> 2026-12-21T06:15:58.224+00:00 | INFO     |   Groups parsed               : 5
+#> 2026-12-21T06:15:58.224+00:00 | INFO     |   Groups collapsed            : 5
+#> 2026-12-21T06:15:58.224+00:00 | INFO     |   Singleton groups            : 0
+#> 2026-12-21T06:15:58.224+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
+#> 2026-12-21T06:15:58.225+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
+#> 2026-12-21T06:15:58.225+00:00 | INFO     |   Taxonomy format             : GTDB
+#> 2026-12-21T06:15:58.225+00:00 | INFO     |   Layout                      : rectangular
+#> 2026-12-21T06:15:58.225+00:00 | INFO     |   Timescale                   : disabled
+#> 2026-12-21T06:15:58.226+00:00 | INFO     | plot_timetree completed successfully
 
 # Standard positions
 p <- plot_timetree(example_tree, rank = "phylum",
@@ -209,54 +209,54 @@ p <- plot_timetree(example_tree, rank = "phylum",
 #> ============================================================
 #>            Rclade: Phylogenetic Tree Visualization
 #> ============================================================
-#> 2026-11-16T06:22:55.378+00:00 | INFO     | Starting plot_timetree pipeline
-#> 2026-11-16T06:22:55.378+00:00 | INFO     | Tree input               : phylo object
-#> 2026-11-16T06:22:55.379+00:00 | INFO     | Rank                     : phylum
-#> 2026-11-16T06:22:55.379+00:00 | INFO     | Layout                   : rectangular
-#> 2026-11-16T06:22:55.379+00:00 | INFO     | Unit                     : auto
-#> 2026-11-16T06:22:55.380+00:00 | INFO     | Step 1/7: Input validation and reading
+#> 2026-12-21T06:15:58.227+00:00 | INFO     | Starting plot_timetree pipeline
+#> 2026-12-21T06:15:58.227+00:00 | INFO     | Tree input               : phylo object
+#> 2026-12-21T06:15:58.227+00:00 | INFO     | Rank                     : phylum
+#> 2026-12-21T06:15:58.227+00:00 | INFO     | Layout                   : rectangular
+#> 2026-12-21T06:15:58.228+00:00 | INFO     | Unit                     : auto
+#> 2026-12-21T06:15:58.228+00:00 | INFO     | Step 1/7: Input validation and reading
 #> 
 #>   --------------------------------------------------
 #>   >> Input Validation
 #>   --------------------------------------------------
-#> 2026-11-16T06:22:55.380+00:00 | INFO     | Tips                     : 50
-#> 2026-11-16T06:22:55.381+00:00 | INFO     | Internal nodes           : 49
-#> 2026-11-16T06:22:55.381+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
-#> 2026-11-16T06:22:55.382+00:00 | INFO     | Input validation passed
-#> 2026-11-16T06:22:55.382+00:00 | INFO     | Timer 'input_reading': 2 ms
-#> 2026-11-16T06:22:55.382+00:00 | INFO     | Step 2/7: Taxonomy parsing
-#> 2026-11-16T06:22:55.382+00:00 | INFO     | Using rank-based taxonomy: phylum
-#> 2026-11-16T06:22:55.388+00:00 | INFO     | Detected format          : GTDB
-#> 2026-11-16T06:22:55.389+00:00 | INFO     | Groups found             : 5
-#> 2026-11-16T06:22:55.389+00:00 | INFO     | Timer 'taxonomy_parsing': 7 ms
-#> 2026-11-16T06:22:55.389+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
-#> 2026-11-16T06:22:55.390+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
-#> 2026-11-16T06:22:55.392+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
-#> 2026-11-16T06:22:55.392+00:00 | INFO     | Valid MRCA nodes         : 5
-#> 2026-11-16T06:22:55.392+00:00 | INFO     | Timer 'mrca_computation': 3 ms
-#> 2026-11-16T06:22:55.393+00:00 | INFO     | Step 4/7: Color generation
-#> 2026-11-16T06:22:55.394+00:00 | INFO     | Color palette            : viridis
-#> 2026-11-16T06:22:55.394+00:00 | INFO     | Step 5/7: Tree rendering
+#> 2026-12-21T06:15:58.229+00:00 | INFO     | Tips                     : 50
+#> 2026-12-21T06:15:58.229+00:00 | INFO     | Internal nodes           : 49
+#> 2026-12-21T06:15:58.229+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
+#> 2026-12-21T06:15:58.230+00:00 | INFO     | Input validation passed
+#> 2026-12-21T06:15:58.230+00:00 | INFO     | Timer 'input_reading': 2 ms
+#> 2026-12-21T06:15:58.230+00:00 | INFO     | Step 2/7: Taxonomy parsing
+#> 2026-12-21T06:15:58.231+00:00 | INFO     | Using rank-based taxonomy: phylum
+#> 2026-12-21T06:15:58.236+00:00 | INFO     | Detected format          : GTDB
+#> 2026-12-21T06:15:58.236+00:00 | INFO     | Groups found             : 5
+#> 2026-12-21T06:15:58.237+00:00 | INFO     | Timer 'taxonomy_parsing': 6 ms
+#> 2026-12-21T06:15:58.237+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
+#> 2026-12-21T06:15:58.237+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
+#> 2026-12-21T06:15:58.239+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
+#> 2026-12-21T06:15:58.240+00:00 | INFO     | Valid MRCA nodes         : 5
+#> 2026-12-21T06:15:58.240+00:00 | INFO     | Timer 'mrca_computation': 3 ms
+#> 2026-12-21T06:15:58.240+00:00 | INFO     | Step 4/7: Color generation
+#> 2026-12-21T06:15:58.242+00:00 | INFO     | Color palette            : viridis
+#> 2026-12-21T06:15:58.242+00:00 | INFO     | Step 5/7: Tree rendering
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
-#> 2026-11-16T06:22:55.497+00:00 | INFO     | Collapsing 5 clades...
-#> 2026-11-16T06:22:55.524+00:00 | INFO     | Clade collapse complete
-#> 2026-11-16T06:22:55.524+00:00 | INFO     | Timer 'tree_rendering': 130 ms
-#> 2026-11-16T06:22:55.525+00:00 | INFO     | Step 6/7: Timescale integration
+#> 2026-12-21T06:15:58.329+00:00 | INFO     | Collapsing 5 clades...
+#> 2026-12-21T06:15:58.354+00:00 | INFO     | Clade collapse complete
+#> 2026-12-21T06:15:58.355+00:00 | INFO     | Timer 'tree_rendering': 112 ms
+#> 2026-12-21T06:15:58.355+00:00 | INFO     | Step 6/7: Timescale integration
 #> 
 #> ============================================================
 #>                       Pipeline Complete
 #> ============================================================
-#> 2026-11-16T06:22:55.601+00:00 | INFO     |   Tips                        : 50
-#> 2026-11-16T06:22:55.602+00:00 | INFO     |   Groups parsed               : 5
-#> 2026-11-16T06:22:55.602+00:00 | INFO     |   Groups collapsed            : 5
-#> 2026-11-16T06:22:55.602+00:00 | INFO     |   Singleton groups            : 0
-#> 2026-11-16T06:22:55.603+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
-#> 2026-11-16T06:22:55.603+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
-#> 2026-11-16T06:22:55.603+00:00 | INFO     |   Taxonomy format             : GTDB
-#> 2026-11-16T06:22:55.603+00:00 | INFO     |   Layout                      : rectangular
-#> 2026-11-16T06:22:55.604+00:00 | INFO     |   Timescale                   : disabled
-#> 2026-11-16T06:22:55.604+00:00 | INFO     | plot_timetree completed successfully
+#> 2026-12-21T06:15:58.412+00:00 | INFO     |   Tips                        : 50
+#> 2026-12-21T06:15:58.412+00:00 | INFO     |   Groups parsed               : 5
+#> 2026-12-21T06:15:58.412+00:00 | INFO     |   Groups collapsed            : 5
+#> 2026-12-21T06:15:58.412+00:00 | INFO     |   Singleton groups            : 0
+#> 2026-12-21T06:15:58.413+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
+#> 2026-12-21T06:15:58.413+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
+#> 2026-12-21T06:15:58.413+00:00 | INFO     |   Taxonomy format             : GTDB
+#> 2026-12-21T06:15:58.413+00:00 | INFO     |   Layout                      : rectangular
+#> 2026-12-21T06:15:58.413+00:00 | INFO     |   Timescale                   : disabled
+#> 2026-12-21T06:15:58.414+00:00 | INFO     | plot_timetree completed successfully
 ```
 
 ## Clade Labels
@@ -271,54 +271,54 @@ p <- plot_timetree(example_tree, rank = "phylum",
 #> ============================================================
 #>            Rclade: Phylogenetic Tree Visualization
 #> ============================================================
-#> 2026-11-16T06:22:55.703+00:00 | INFO     | Starting plot_timetree pipeline
-#> 2026-11-16T06:22:55.704+00:00 | INFO     | Tree input               : phylo object
-#> 2026-11-16T06:22:55.704+00:00 | INFO     | Rank                     : phylum
-#> 2026-11-16T06:22:55.704+00:00 | INFO     | Layout                   : rectangular
-#> 2026-11-16T06:22:55.705+00:00 | INFO     | Unit                     : auto
-#> 2026-11-16T06:22:55.705+00:00 | INFO     | Step 1/7: Input validation and reading
+#> 2026-12-21T06:15:58.503+00:00 | INFO     | Starting plot_timetree pipeline
+#> 2026-12-21T06:15:58.504+00:00 | INFO     | Tree input               : phylo object
+#> 2026-12-21T06:15:58.504+00:00 | INFO     | Rank                     : phylum
+#> 2026-12-21T06:15:58.504+00:00 | INFO     | Layout                   : rectangular
+#> 2026-12-21T06:15:58.504+00:00 | INFO     | Unit                     : auto
+#> 2026-12-21T06:15:58.505+00:00 | INFO     | Step 1/7: Input validation and reading
 #> 
 #>   --------------------------------------------------
 #>   >> Input Validation
 #>   --------------------------------------------------
-#> 2026-11-16T06:22:55.706+00:00 | INFO     | Tips                     : 50
-#> 2026-11-16T06:22:55.706+00:00 | INFO     | Internal nodes           : 49
-#> 2026-11-16T06:22:55.706+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
-#> 2026-11-16T06:22:55.707+00:00 | INFO     | Input validation passed
-#> 2026-11-16T06:22:55.707+00:00 | INFO     | Timer 'input_reading': 2 ms
-#> 2026-11-16T06:22:55.708+00:00 | INFO     | Step 2/7: Taxonomy parsing
-#> 2026-11-16T06:22:55.708+00:00 | INFO     | Using rank-based taxonomy: phylum
-#> 2026-11-16T06:22:55.714+00:00 | INFO     | Detected format          : GTDB
-#> 2026-11-16T06:22:55.714+00:00 | INFO     | Groups found             : 5
-#> 2026-11-16T06:22:55.715+00:00 | INFO     | Timer 'taxonomy_parsing': 7 ms
-#> 2026-11-16T06:22:55.715+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
-#> 2026-11-16T06:22:55.715+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
-#> 2026-11-16T06:22:55.718+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
-#> 2026-11-16T06:22:55.718+00:00 | INFO     | Valid MRCA nodes         : 5
-#> 2026-11-16T06:22:55.718+00:00 | INFO     | Timer 'mrca_computation': 3 ms
-#> 2026-11-16T06:22:55.719+00:00 | INFO     | Step 4/7: Color generation
-#> 2026-11-16T06:22:55.720+00:00 | INFO     | Color palette            : viridis
-#> 2026-11-16T06:22:55.720+00:00 | INFO     | Step 5/7: Tree rendering
+#> 2026-12-21T06:15:58.505+00:00 | INFO     | Tips                     : 50
+#> 2026-12-21T06:15:58.506+00:00 | INFO     | Internal nodes           : 49
+#> 2026-12-21T06:15:58.506+00:00 | INFO     | Edge lengths range       : 40.1579 to 2758.4006
+#> 2026-12-21T06:15:58.507+00:00 | INFO     | Input validation passed
+#> 2026-12-21T06:15:58.507+00:00 | INFO     | Timer 'input_reading': 2 ms
+#> 2026-12-21T06:15:58.507+00:00 | INFO     | Step 2/7: Taxonomy parsing
+#> 2026-12-21T06:15:58.507+00:00 | INFO     | Using rank-based taxonomy: phylum
+#> 2026-12-21T06:15:58.513+00:00 | INFO     | Detected format          : GTDB
+#> 2026-12-21T06:15:58.513+00:00 | INFO     | Groups found             : 5
+#> 2026-12-21T06:15:58.514+00:00 | INFO     | Timer 'taxonomy_parsing': 6 ms
+#> 2026-12-21T06:15:58.514+00:00 | INFO     | Step 3/7: MRCA computation and monophyly check
+#> 2026-12-21T06:15:58.514+00:00 | INFO     | Checking monophyly and computing MRCA for each group...
+#> 2026-12-21T06:15:58.516+00:00 | INFO     | Valid groups for collapse: 5 out of 5 total groups
+#> 2026-12-21T06:15:58.517+00:00 | INFO     | Valid MRCA nodes         : 5
+#> 2026-12-21T06:15:58.517+00:00 | INFO     | Timer 'mrca_computation': 3 ms
+#> 2026-12-21T06:15:58.517+00:00 | INFO     | Step 4/7: Color generation
+#> 2026-12-21T06:15:58.519+00:00 | INFO     | Color palette            : viridis
+#> 2026-12-21T06:15:58.519+00:00 | INFO     | Step 5/7: Tree rendering
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
 #> ! # Invaild edge matrix for <phylo>. A <tbl_df> is returned.
-#> 2026-11-16T06:22:55.818+00:00 | INFO     | Collapsing 5 clades...
-#> 2026-11-16T06:22:55.851+00:00 | INFO     | Clade collapse complete
-#> 2026-11-16T06:22:55.852+00:00 | INFO     | Timer 'tree_rendering': 131 ms
-#> 2026-11-16T06:22:55.854+00:00 | INFO     | Step 6/7: Timescale integration
+#> 2026-12-21T06:15:58.605+00:00 | INFO     | Collapsing 5 clades...
+#> 2026-12-21T06:15:58.630+00:00 | INFO     | Clade collapse complete
+#> 2026-12-21T06:15:58.631+00:00 | INFO     | Timer 'tree_rendering': 111 ms
+#> 2026-12-21T06:15:58.634+00:00 | INFO     | Step 6/7: Timescale integration
 #> 
 #> ============================================================
 #>                       Pipeline Complete
 #> ============================================================
-#> 2026-11-16T06:22:55.932+00:00 | INFO     |   Tips                        : 50
-#> 2026-11-16T06:22:55.932+00:00 | INFO     |   Groups parsed               : 5
-#> 2026-11-16T06:22:55.932+00:00 | INFO     |   Groups collapsed            : 5
-#> 2026-11-16T06:22:55.933+00:00 | INFO     |   Singleton groups            : 0
-#> 2026-11-16T06:22:55.933+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
-#> 2026-11-16T06:22:55.933+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
-#> 2026-11-16T06:22:55.934+00:00 | INFO     |   Taxonomy format             : GTDB
-#> 2026-11-16T06:22:55.934+00:00 | INFO     |   Layout                      : rectangular
-#> 2026-11-16T06:22:55.934+00:00 | INFO     |   Timescale                   : disabled
-#> 2026-11-16T06:22:55.934+00:00 | INFO     | plot_timetree completed successfully
+#> 2026-12-21T06:15:58.694+00:00 | INFO     |   Tips                        : 50
+#> 2026-12-21T06:15:58.694+00:00 | INFO     |   Groups parsed               : 5
+#> 2026-12-21T06:15:58.695+00:00 | INFO     |   Groups collapsed            : 5
+#> 2026-12-21T06:15:58.695+00:00 | INFO     |   Singleton groups            : 0
+#> 2026-12-21T06:15:58.695+00:00 | INFO     |   Skipped (non-monophyletic)  : 0
+#> 2026-12-21T06:15:58.695+00:00 | INFO     |   Skipped (root/zero-tip)     : 0
+#> 2026-12-21T06:15:58.696+00:00 | INFO     |   Taxonomy format             : GTDB
+#> 2026-12-21T06:15:58.696+00:00 | INFO     |   Layout                      : rectangular
+#> 2026-12-21T06:15:58.696+00:00 | INFO     |   Timescale                   : disabled
+#> 2026-12-21T06:15:58.696+00:00 | INFO     | plot_timetree completed successfully
 print(p)
 ```
 

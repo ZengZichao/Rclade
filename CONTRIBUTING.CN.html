@@ -40,6 +40,7 @@
 
 <div id="为-rclade-做贡献" class="section level1">
 
+<p><a href="CONTRIBUTING.EN.html">English</a> | <a href="CONTRIBUTING.CN.html">中文</a></p>
 <blockquote>
 <p><strong>说明：</strong> GitHub 仓库位于 <a href="https://github.com/zengzichao/Rclade%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%8F%90%E4%BA%A4" class="external-link uri">https://github.com/zengzichao/Rclade，欢迎提交</a> Issue 和 Pull Request。</p>
 </blockquote>
@@ -113,10 +114,50 @@
 <span><span class="fu">covr</span><span class="fu">::</span><span class="fu"><a href="https://covr.r-lib.org/reference/package_coverage.html" class="external-link">package_coverage</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
-<h2 id="文档">文档<a class="anchor" aria-label="anchor" href="#%E6%96%87%E6%A1%A3"></a></h2>
-<ul><li>如果用户可见行为发生变化，请同时更新 <code>README.EN.md</code> 和 <code>README.CN.md</code>。</li>
-<li>重要变更请更新 <code>NEWS.EN.md</code> 和 <code>NEWS.CN.md</code>。</li>
-<li>修改 roxygen 注释后，使用 <code>devtools::document()</code> 重新生成 <code>man/</code> 页面。</li>
+<h2 id="文档规范">文档规范<a class="anchor" aria-label="anchor" href="#%E6%96%87%E6%A1%A3%E8%A7%84%E8%8C%83"></a></h2>
+<p>文档体系的完整地图见 <a href="README.html">README.md</a>，随包手册的目录结构与编写约定见 <a href="inst/docs/README.html">inst/docs/README.md</a>。修改用户可见行为时，请同步更新对应文档：</p>
+<table class="table"><colgroup><col width="27%"><col width="27%"><col width="45%"></colgroup><thead><tr><th>文档</th>
+<th>路径</th>
+<th>更新时机</th>
+</tr></thead><tbody><tr><td>语言入口与文档地图</td>
+<td><code>README.md</code></td>
+<td>项目简介、徽章、文档地图变化时</td>
+</tr><tr><td>完整 README</td>
+<td>
+<code>README.EN.md</code>、<code>README.CN.md</code>
+</td>
+<td>功能、参数表、CLI 选项、安装方式变化时（中英文同步）</td>
+</tr><tr><td>随包手册</td>
+<td>
+<code>inst/docs/en/</code>、<code>inst/docs/cn/</code>
+</td>
+<td>用法、教程、FAQ、函数参考变化时（中英文同步）</td>
+</tr><tr><td>Vignette</td>
+<td><code>vignettes/*.Rmd</code></td>
+<td>教程内容变化时；同时重建 <code>inst/doc/</code> 中的预构建 HTML</td>
+</tr><tr><td>函数手册</td>
+<td><code>man/*.Rd</code></td>
+<td>修改 roxygen 注释后运行 <code>devtools::document()</code>
+</td>
+</tr><tr><td>更新日志</td>
+<td>
+<code>NEWS.md</code>、<code>NEWS.EN.md</code>、<code>NEWS.CN.md</code>
+</td>
+<td>每个对外可见变更</td>
+</tr><tr><td>在线文档配置</td>
+<td><code>_pkgdown.yml</code></td>
+<td>新增或调整导出函数分组、文章时</td>
+</tr><tr><td>子目录技术说明</td>
+<td>
+<code>benchmark_results/README.md</code>、<code>evaluation/README.md</code>、<code>tests/functional/README.md</code>
+</td>
+<td>数据文件或测试覆盖变化时</td>
+</tr></tbody></table><p>编写约定：</p>
+<ul><li>中英文 README、NEWS、CONTRIBUTING 与 <code>inst/docs/{en,cn}/</code> 的章节结构和文件名保持一致。</li>
+<li>
+<code>inst/docs/</code> 每个页面以一级标题（<code>#</code>）开头，页尾保留统一导航页脚（语言切换 + 文档首页）。</li>
+<li>函数参考按模块组织；每个条目依次包含说明、<strong>用法</strong>、<strong>参数</strong>、<strong>返回值</strong>、<strong>示例</strong>。内部函数须明确标注并以 <code>Rclade:::fn()</code> 形式调用。</li>
+<li>所有相对链接必须指向仓库内实际存在的文件。</li>
 </ul></div>
 <div class="section level2">
 <h2 id="许可证">许可证<a class="anchor" aria-label="anchor" href="#%E8%AE%B8%E5%8F%AF%E8%AF%81"></a></h2>

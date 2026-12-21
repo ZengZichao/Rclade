@@ -42,13 +42,43 @@
 
 <p><a href="README.EN.html">English</a> | <a href="README.CN.html">中文</a></p>
 <!-- badges: start -->
-<p><a href="https://www.r-project.org/" class="external-link"><img src="https://img.shields.io/badge/R-%E5%8C%85-blue.svg" alt="R 包"></a> <a href="https://opensource.org/licenses/MIT" class="external-link"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-yellow.svg" alt="许可证: MIT"></a> <a href=""><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.1.6-green.svg" alt="版本"></a> <!-- badges: end --></p>
+<p><a href="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a> <a href="https://github.com/zengzichao/Rclade/releases" class="external-link"><img src="https://img.shields.io/badge/version-1.1.6-green.svg" alt="Version"></a> <a href="https://orcid.org/0000-0001-6553-970X" class="external-link"><img src="https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&amp;logoColor=white" alt="ORCID"></a> <!-- badges: end --></p>
 <blockquote>
 <p><strong>说明：</strong> GitHub 仓库位于 <a href="https://github.com/zengzichao/Rclade%EF%BC%8C%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88%E8%AF%B7%E6%8F%90%E4%BA%A4%E8%87%B3" class="external-link uri">https://github.com/zengzichao/Rclade，问题反馈请提交至</a> <a href="https://github.com/zengzichao/Rclade/issues" class="external-link uri">https://github.com/zengzichao/Rclade/issues</a>。 请按下方所示从源码 tarball 安装，也可克隆 GitHub 仓库。</p>
 </blockquote>
 <p>Rclade 提供单函数调用的大型系统发育树自动折叠与地质时间轴可视化流水线。专为<strong>深时系统发育组学</strong>和<strong>微生物进化研究</strong>设计，支持在地质时间轴（Ga/Ma）上可视化分类学关系，基于 GTDB、Silva 或 NCBI 分类系统自动折叠演化支（clade）。</p>
 <div class="section level2">
+<h2 id="目录">目录<a class="anchor" aria-label="anchor" href="#%E7%9B%AE%E5%BD%95"></a></h2>
+<ul><li><a href="#%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3">详细文档</a></li>
+<li><a href="#%E5%8A%9F%E8%83%BD%E7%89%B9%E6%80%A7">功能特性</a></li>
+<li><a href="#%E5%AE%89%E8%A3%85">安装</a></li>
+<li><a href="#%E6%B5%81%E7%A8%8B%E6%A6%82%E8%A7%88">流程概览</a></li>
+<li><a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B">快速开始</a></li>
+<li><a href="#%E6%94%AF%E6%8C%81%E7%9A%84%E5%88%86%E7%B1%BB%E6%A0%87%E7%AD%BE%E6%A0%BC%E5%BC%8F">支持的分类标签格式</a></li>
+<li><a href="#%E6%A0%B8%E5%BF%83%E5%87%BD%E6%95%B0">核心函数</a></li>
+<li><a href="#%E6%8C%87%E5%AE%9A%E6%BC%94%E5%8C%96%E6%94%AF%E6%8A%98%E5%8F%A0">指定演化支折叠</a></li>
+<li><a href="#%E7%89%B9%E6%AE%8A%E7%A5%96%E5%85%88%E8%8A%82%E7%82%B9%E6%A0%87%E8%AF%86%E7%AC%A6">特殊祖先节点标识符</a></li>
+<li><a href="#%E5%A4%9A%E6%A0%91%E6%96%87%E4%BB%B6%E5%A4%84%E7%90%86">多树文件处理</a></li>
+<li><a href="#%E5%A4%96%E9%83%A8%E5%88%86%E7%B1%BB%E5%AD%A6%E6%96%87%E4%BB%B6">外部分类学文件</a></li>
+<li><a href="#%E6%A0%91-%E5%BA%8F%E5%88%97%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81">树-序列交叉验证</a></li>
+<li><a href="#%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E8%80%83">命令行参考</a></li>
+<li><a href="#plot_timetree-%E5%8F%82%E6%95%B0%E8%A1%A8"><code>plot_timetree()</code> 参数表</a></li>
+<li><a href="#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F">输入/输出格式</a></li>
+<li><a href="#%E6%A0%87%E5%87%86%E5%90%88%E8%A7%84">标准合规</a></li>
+<li><a href="#%E9%80%80%E5%87%BA%E7%A0%81">退出码</a></li>
+<li><a href="#%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5">故障排查</a></li>
+<li><a href="#%E5%AE%9E%E6%97%B6%E6%97%A5%E5%BF%97%E7%B3%BB%E7%BB%9F">实时日志系统</a></li>
+<li><a href="#%E8%87%AA%E6%A3%80%E6%A8%A1%E5%BC%8F">自检模式</a></li>
+<li><a href="#%E6%80%A7%E8%83%BD%E5%9F%BA%E5%87%86">性能基准</a></li>
+<li><a href="#%E4%BE%9D%E8%B5%96">依赖</a></li>
+<li><a href="#%E5%BC%95%E7%94%A8">引用</a></li>
+<li><a href="#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97">贡献指南</a></li>
+<li><a href="#%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E4%B8%8E%E7%BB%B4%E6%8A%A4%E8%80%85">联系方式与维护者</a></li>
+<li><a href="#%E8%AE%B8%E5%8F%AF%E8%AF%81">许可证</a></li>
+</ul></div>
+<div class="section level2">
 <h2 id="详细文档">详细文档<a class="anchor" aria-label="anchor" href="#%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3"></a></h2>
+<p>文档体系的完整地图见根目录 <a href="README.html">README.md</a>。</p>
 <p>在线 pkgdown 文档站（函数参考、文章、更新日志）由 <code>main</code> 分支自动构建：<a href="https://zengzichao.github.io/Rclade" class="uri">https://zengzichao.github.io/Rclade</a>。</p>
 <p>除本页快速参考外，Rclade 还随包发布了一套完整的中英双语使用文档（含各函数参考、教程、示例集锦与常见问题），位于 <code>inst/docs/</code>：</p>
 <ul><li>中文文档总览：<a href="inst/docs/cn/index.html">inst/docs/cn/index.md</a>
@@ -58,6 +88,10 @@
 <li>函数参考（中文）：<a href="inst/docs/cn/reference/index.html">inst/docs/cn/reference/index.md</a>
 </li>
 <li>Function reference (EN)：<a href="inst/docs/en/reference/index.html">inst/docs/en/reference/index.md</a>
+</li>
+<li>文档目录说明：<a href="inst/docs/README.html">inst/docs/README.md</a>
+</li>
+<li>更新日志：<a href="NEWS.CN.html">NEWS.CN.md</a>
 </li>
 </ul></div>
 <div class="section level2">

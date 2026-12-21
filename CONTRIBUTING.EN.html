@@ -40,6 +40,7 @@
 
 <div id="contributing-to-rclade" class="section level1">
 
+<p><a href="CONTRIBUTING.EN.html">English</a> | <a href="CONTRIBUTING.CN.html">中文</a></p>
 <blockquote>
 <p><strong>Note:</strong> GitHub repository at <a href="https://github.com/zengzichao/Rclade" class="external-link uri">https://github.com/zengzichao/Rclade</a>. Issues and pull requests welcome.</p>
 </blockquote>
@@ -111,10 +112,48 @@
 <span><span class="fu">covr</span><span class="fu">::</span><span class="fu"><a href="https://covr.r-lib.org/reference/package_coverage.html" class="external-link">package_coverage</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
-<h2 id="documentation">Documentation<a class="anchor" aria-label="anchor" href="#documentation"></a></h2>
-<ul><li>Update both <code>README.EN.md</code> and <code>README.CN.md</code> if user-facing behavior changes.</li>
-<li>Update <code>NEWS.EN.md</code> and <code>NEWS.CN.md</code> for notable changes.</li>
-<li>Regenerate <code>man/</code> pages with <code>devtools::document()</code> when roxygen comments change.</li>
+<h2 id="documentation-standards">Documentation Standards<a class="anchor" aria-label="anchor" href="#documentation-standards"></a></h2>
+<p>See <a href="README.html">README.md</a> for the full documentation map and <a href="inst/docs/README.html">inst/docs/README.md</a> for the layout and conventions of the bundled manual. When user-facing behavior changes, update the corresponding documents:</p>
+<table class="table"><colgroup><col width="31%"><col width="18%"><col width="50%"></colgroup><thead><tr><th>Document</th>
+<th>Path</th>
+<th>When to update</th>
+</tr></thead><tbody><tr><td>Language hub and documentation map</td>
+<td><code>README.md</code></td>
+<td>Project summary, badges, or documentation map changes</td>
+</tr><tr><td>Full README</td>
+<td>
+<code>README.EN.md</code>, <code>README.CN.md</code>
+</td>
+<td>Features, parameter tables, CLI options, or installation change (both languages)</td>
+</tr><tr><td>Bundled manual</td>
+<td>
+<code>inst/docs/en/</code>, <code>inst/docs/cn/</code>
+</td>
+<td>Usage, tutorials, FAQ, or function reference changes (both languages)</td>
+</tr><tr><td>Vignettes</td>
+<td><code>vignettes/*.Rmd</code></td>
+<td>Tutorial content changes; rebuild the prebuilt HTML in <code>inst/doc/</code> as well</td>
+</tr><tr><td>Function manual</td>
+<td><code>man/*.Rd</code></td>
+<td>Run <code>devtools::document()</code> after modifying roxygen comments</td>
+</tr><tr><td>Changelog</td>
+<td>
+<code>NEWS.md</code>, <code>NEWS.EN.md</code>, <code>NEWS.CN.md</code>
+</td>
+<td>Every user-visible change</td>
+</tr><tr><td>pkgdown configuration</td>
+<td><code>_pkgdown.yml</code></td>
+<td>Adding or regrouping exported functions or articles</td>
+</tr><tr><td>Subdirectory technical notes</td>
+<td>
+<code>benchmark_results/README.md</code>, <code>evaluation/README.md</code>, <code>tests/functional/README.md</code>
+</td>
+<td>Data files or test coverage change</td>
+</tr></tbody></table><p>Conventions:</p>
+<ul><li>Keep the section structure and file names aligned across the English/Chinese README, NEWS, CONTRIBUTING, and <code>inst/docs/{en,cn}/</code>.</li>
+<li>Every page under <code>inst/docs/</code> starts with a single level-1 heading (<code>#</code>) and ends with a navigation footer (language switch + documentation home).</li>
+<li>Function reference pages are organized by module; each entry follows the order: summary, <strong>Usage</strong>, <strong>Arguments</strong>, <strong>Value</strong>, <strong>Examples</strong>. Internal functions must be explicitly marked and called as <code>Rclade:::fn()</code>.</li>
+<li>All relative links must point to files that exist in the repository.</li>
 </ul></div>
 <div class="section level2">
 <h2 id="license">License<a class="anchor" aria-label="anchor" href="#license"></a></h2>

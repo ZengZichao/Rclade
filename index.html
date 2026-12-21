@@ -57,15 +57,64 @@
 <div class="page-header"><h1 id="rclade">Rclade<a class="anchor" aria-label="anchor" href="#rclade"></a>
 </h1></div>
 <p><strong>Automated Deep-Time Phylogenetic Tree Collapsing and Visualization</strong></p>
-<p>Version: 1.1.6 <a href="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a> <a href="https://orcid.org/0000-0001-6553-970X" class="external-link"><img src="https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&amp;logoColor=white" alt="ORCID"></a></p>
-<p>Rclade provides a single-function pipeline for automated collapsing and visualization of large phylogenetic trees with geological timescales.</p>
-<ul>
-<li><a href="https://github.com/zengzichao/Rclade/blob/main/README.EN.md" class="external-link">English README</a></li>
-<li><a href="https://github.com/zengzichao/Rclade/blob/main/README.CN.md" class="external-link">中文 README</a></li>
-<li>Online documentation (pkgdown): <a href="https://zengzichao.github.io/Rclade/" class="uri">https://zengzichao.github.io/Rclade/</a>
-</li>
-</ul>
+<p><a href="README.EN.html">English</a> | <a href="README.CN.html">中文</a></p>
+<!-- badges: start -->
+
+<p>Rclade provides a single-function pipeline for automated collapsing and visualization of large phylogenetic trees with geological timescales. It is designed for <strong>deep-time phylogenomics</strong> and <strong>microbial evolution studies</strong>, enabling researchers to visualize taxonomic relationships across geological time scales (Ga/Ma) with automatic clade collapsing based on GTDB, Silva, or NCBI taxonomy.</p>
+<div class="section level2">
+<h2 id="documentation-map">Documentation map<a class="anchor" aria-label="anchor" href="#documentation-map"></a>
+</h2>
+<table class="table">
+<colgroup>
+<col width="50%">
+<col width="50%">
+</colgroup>
+<thead><tr>
+<th>Document</th>
+<th>Contents</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><a href="README.EN.html">English README</a></td>
+<td>Complete reference: features, installation, CLI, parameters, formats</td>
+</tr>
+<tr>
+<td><a href="README.CN.html">中文 README</a></td>
+<td>完整中文参考：功能、安装、命令行、参数表、输入输出格式</td>
+</tr>
+<tr>
+<td><a href="https://zengzichao.github.io/Rclade/">Online documentation</a></td>
+<td>pkgdown site: function reference, vignettes, changelog</td>
+</tr>
+<tr>
+<td><a href="inst/docs/en/index.html">Documentation index</a></td>
+<td>Bundled English manual: getting started, tutorials, cookbook, FAQ, reference</td>
+</tr>
+<tr>
+<td><a href="inst/docs/cn/index.html">中文文档总览</a></td>
+<td>随包发布的中文使用手册</td>
+</tr>
+<tr>
+<td><a href="inst/docs/README.html">Documentation directory guide</a></td>
+<td>Structure and conventions of <code>inst/docs/</code>
+</td>
+</tr>
+<tr>
+<td><a href="NEWS.html">Changelog</a></td>
+<td>Release notes (<a href="NEWS.EN.html">English</a> · <a href="NEWS.CN.html">中文</a>)</td>
+</tr>
+<tr>
+<td><a href="CONTRIBUTING.html">Contributing</a></td>
+<td>Development setup, testing, documentation standards</td>
+</tr>
+<tr>
+<td><a href="REPRODUCIBILITY.html">Reproducibility</a></td>
+<td>Environment and benchmark reproduction protocol</td>
+</tr>
+</tbody>
+</table>
 <p>The GitHub repository is at <a href="https://github.com/zengzichao/Rclade" class="external-link uri">https://github.com/zengzichao/Rclade</a>. Report issues at <a href="https://github.com/zengzichao/Rclade/issues" class="external-link uri">https://github.com/zengzichao/Rclade/issues</a>.</p>
+</div>
 <div class="section level2">
 <h2 id="installation-from-source">Installation from source<a class="anchor" aria-label="anchor" href="#installation-from-source"></a>
 </h2>
@@ -86,7 +135,7 @@
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">p</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
-<h2 id="reference">Reference<a class="anchor" aria-label="anchor" href="#reference"></a>
+<h2 id="citation">Citation<a class="anchor" aria-label="anchor" href="#citation"></a>
 </h2>
 <p>Zeng Z (2026). Rclade: automated taxonomic collapsing and geological-timescale annotation of time-calibrated phylogenetic trees in R. bioRxiv. <a href="doi:10.64898/2026.08.27.747462" class="uri">doi:10.64898/2026.08.27.747462</a></p>
 </div>
@@ -134,7 +183,15 @@
 </ul>
 </div>
 
-
+<div class="dev-status">
+<h2 data-toc-skip>Dev status</h2>
+<ul class="list-unstyled">
+<li><a href="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a></li>
+<li><a href="https://github.com/zengzichao/Rclade/releases" class="external-link"><img src="https://img.shields.io/badge/version-1.1.6-green.svg" alt="Version"></a></li>
+<li><a href="https://orcid.org/0000-0001-6553-970X" class="external-link"><img src="https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&amp;logoColor=white" alt="ORCID"></a></li>
+</ul>
+</div>
 
   </aside>
 </div>
