@@ -28,11 +28,12 @@ rclade_options(
 \item{color_palette}{Character. Palette name (e.g. "viridis", "plasma", "Set1").}
 
 \item{taxonomy_format}{Character. One of "auto", "GTDB", "Silva", "NCBI",
-"embedded", "custom_regex".}
+"custom_rank", "custom_regex".}
 
 \item{add_timescale}{Logical. Whether to add a geological timescale.}
 
-\item{timescale_mode}{Character. "radial", "linear", "none".}
+\item{timescale_mode}{Character. "radial" (default), "linear", "none",
+"block", or "background".}
 
 \item{unit}{Character or NULL. "Ma", "Ga", or NULL. Required when
 add_timescale = TRUE (the pipeline aborts for NULL); NULL leaves native

@@ -1,5 +1,7 @@
 # Contributing to Rclade
 
+[English](CONTRIBUTING.EN.md) | [中文](CONTRIBUTING.CN.md)
+
 > **Note:** GitHub repository at https://github.com/zengzichao/Rclade. Issues and pull requests welcome.
 
 Thank you for your interest in contributing to Rclade!
@@ -78,11 +80,27 @@ testthat::test_file("tests/testthat/test-taxonomy.R")
 covr::package_coverage()
 ```
 
-## Documentation
+## Documentation Standards
 
-- Update both `README.EN.md` and `README.CN.md` if user-facing behavior changes.
-- Update `NEWS.EN.md` and `NEWS.CN.md` for notable changes.
-- Regenerate `man/` pages with `devtools::document()` when roxygen comments change.
+See [README.md](README.md) for the full documentation map and [inst/docs/README.md](inst/docs/README.md) for the layout and conventions of the bundled manual. When user-facing behavior changes, update the corresponding documents:
+
+| Document | Path | When to update |
+|----------|------|----------------|
+| Language hub and documentation map | `README.md` | Project summary, badges, or documentation map changes |
+| Full README | `README.EN.md`, `README.CN.md` | Features, parameter tables, CLI options, or installation change (both languages) |
+| Bundled manual | `inst/docs/en/`, `inst/docs/cn/` | Usage, tutorials, FAQ, or function reference changes (both languages) |
+| Vignettes | `vignettes/*.Rmd` | Tutorial content changes; rebuild the prebuilt HTML in `inst/doc/` as well |
+| Function manual | `man/*.Rd` | Run `devtools::document()` after modifying roxygen comments |
+| Changelog | `NEWS.md`, `NEWS.EN.md`, `NEWS.CN.md` | Every user-visible change |
+| pkgdown configuration | `_pkgdown.yml` | Adding or regrouping exported functions or articles |
+| Subdirectory technical notes | `benchmark_results/README.md`, `evaluation/README.md`, `tests/functional/README.md` | Data files or test coverage change |
+
+Conventions:
+
+- Keep the section structure and file names aligned across the English/Chinese README, NEWS, CONTRIBUTING, and `inst/docs/{en,cn}/`.
+- Every page under `inst/docs/` starts with a single level-1 heading (`#`) and ends with a navigation footer (language switch + documentation home).
+- Function reference pages are organized by module; each entry follows the order: summary, **Usage**, **Arguments**, **Value**, **Examples**. Internal functions must be explicitly marked and called as `Rclade:::fn()`.
+- All relative links must point to files that exist in the repository.
 
 ## License
 

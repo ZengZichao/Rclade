@@ -1,5 +1,7 @@
 # 为 Rclade 做贡献
 
+[English](CONTRIBUTING.EN.md) | [中文](CONTRIBUTING.CN.md)
+
 > **说明：** GitHub 仓库位于 https://github.com/zengzichao/Rclade，欢迎提交 Issue 和 Pull Request。
 
 感谢您有兴趣参与 Rclade 的开发！
@@ -78,11 +80,27 @@ testthat::test_file("tests/testthat/test-taxonomy.R")
 covr::package_coverage()
 ```
 
-## 文档
+## 文档规范
 
-- 如果用户可见行为发生变化，请同时更新 `README.EN.md` 和 `README.CN.md`。
-- 重要变更请更新 `NEWS.EN.md` 和 `NEWS.CN.md`。
-- 修改 roxygen 注释后，使用 `devtools::document()` 重新生成 `man/` 页面。
+文档体系的完整地图见 [README.md](README.md)，随包手册的目录结构与编写约定见 [inst/docs/README.md](inst/docs/README.md)。修改用户可见行为时，请同步更新对应文档：
+
+| 文档 | 路径 | 更新时机 |
+|------|------|----------|
+| 语言入口与文档地图 | `README.md` | 项目简介、徽章、文档地图变化时 |
+| 完整 README | `README.EN.md`、`README.CN.md` | 功能、参数表、CLI 选项、安装方式变化时（中英文同步） |
+| 随包手册 | `inst/docs/en/`、`inst/docs/cn/` | 用法、教程、FAQ、函数参考变化时（中英文同步） |
+| Vignette | `vignettes/*.Rmd` | 教程内容变化时；同时重建 `inst/doc/` 中的预构建 HTML |
+| 函数手册 | `man/*.Rd` | 修改 roxygen 注释后运行 `devtools::document()` |
+| 更新日志 | `NEWS.md`、`NEWS.EN.md`、`NEWS.CN.md` | 每个对外可见变更 |
+| 在线文档配置 | `_pkgdown.yml` | 新增或调整导出函数分组、文章时 |
+| 子目录技术说明 | `benchmark_results/README.md`、`evaluation/README.md`、`tests/functional/README.md` | 数据文件或测试覆盖变化时 |
+
+编写约定：
+
+- 中英文 README、NEWS、CONTRIBUTING 与 `inst/docs/{en,cn}/` 的章节结构和文件名保持一致。
+- `inst/docs/` 每个页面以一级标题（`#`）开头，页尾保留统一导航页脚（语言切换 + 文档首页）。
+- 函数参考按模块组织；每个条目依次包含说明、**用法**、**参数**、**返回值**、**示例**。内部函数须明确标注并以 `Rclade:::fn()` 形式调用。
+- 所有相对链接必须指向仓库内实际存在的文件。
 
 ## 许可证
 

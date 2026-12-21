@@ -35,3 +35,7 @@ ape 的 Newick 解析器在 Linux 上遇到超过约 512 字符的标签会使�
 
 **英文文档在哪里？**
 英文文档位于 `inst/docs/en/`，入口为 [inst/docs/en/index.md](../en/index.md)。
+
+---
+
+[English](../en/faq.md) | [文档首页](index.md)

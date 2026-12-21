@@ -2,17 +2,35 @@
 
 **Automated Deep-Time Phylogenetic Tree Collapsing and Visualization**
 
-Version: 1.1.6
-[![CI](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml)
+[English](README.EN.md) | [中文](README.CN.md)
+
+<!-- badges: start -->
+[![R-CMD-check](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1.6-green.svg)](https://github.com/zengzichao/Rclade/releases)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6553-970X)
+<!-- badges: end -->
 
 Rclade provides a single-function pipeline for automated collapsing and
-visualization of large phylogenetic trees with geological timescales.
+visualization of large phylogenetic trees with geological timescales. It is
+designed for **deep-time phylogenomics** and **microbial evolution studies**,
+enabling researchers to visualize taxonomic relationships across geological
+time scales (Ga/Ma) with automatic clade collapsing based on GTDB, Silva, or
+NCBI taxonomy.
 
-- [English README](https://github.com/zengzichao/Rclade/blob/main/README.EN.md)
-- [中文 README](https://github.com/zengzichao/Rclade/blob/main/README.CN.md)
-- Online documentation (pkgdown): https://zengzichao.github.io/Rclade/
+## Documentation map
+
+| Document | Contents |
+|----------|----------|
+| [English README](README.EN.md) | Complete reference: features, installation, CLI, parameters, formats |
+| [中文 README](README.CN.md) | 完整中文参考：功能、安装、命令行、参数表、输入输出格式 |
+| [Online documentation](https://zengzichao.github.io/Rclade/) | pkgdown site: function reference, vignettes, changelog |
+| [Documentation index](inst/docs/en/index.md) | Bundled English manual: getting started, tutorials, cookbook, FAQ, reference |
+| [中文文档总览](inst/docs/cn/index.md) | 随包发布的中文使用手册 |
+| [Documentation directory guide](inst/docs/README.md) | Structure and conventions of `inst/docs/` |
+| [Changelog](NEWS.md) | Release notes ([English](NEWS.EN.md) · [中文](NEWS.CN.md)) |
+| [Contributing](CONTRIBUTING.md) | Development setup, testing, documentation standards |
+| [Reproducibility](REPRODUCIBILITY.md) | Environment and benchmark reproduction protocol |
 
 The GitHub repository is at https://github.com/zengzichao/Rclade.
 Report issues at https://github.com/zengzichao/Rclade/issues.
@@ -40,7 +58,7 @@ p <- plot_timetree(example_tree, rank = "phylum", add_timescale = FALSE)
 print(p)
 ```
 
-## Reference
+## Citation
 
 Zeng Z (2026). Rclade: automated taxonomic collapsing and geological-timescale annotation of time-calibrated phylogenetic trees in R. bioRxiv. doi:10.64898/2026.08.27.747462
 

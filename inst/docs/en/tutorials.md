@@ -107,3 +107,7 @@ Use `Rscript -e 'Rclade::run_rclade_cli(c("--help"))'` to list options, or launc
 
 - [Cookbook](cookbook.md) for more copy-paste recipes.
 - [Reference index](reference/index.md) for every function.
+
+---
+
+[中文](../cn/tutorials.md) | [Documentation Home](index.md)

@@ -1,5 +1,7 @@
 # Rclade News
 
+[English](NEWS.EN.md) | [中文](NEWS.CN.md)
+
 ## Rclade 1.1.6 (2026-11-02)
 
 Label placement, HPD rendering and a new option for labelling without collapsing.

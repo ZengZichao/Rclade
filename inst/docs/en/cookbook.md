@@ -105,3 +105,7 @@ save_session_info("session_info.txt")
 ```
 
 See also [Reference index](reference/index.md).
+
+---
+
+[中文](../cn/cookbook.md) | [Documentation Home](index.md)

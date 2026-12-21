@@ -15,4 +15,6 @@
 | [日志与计时](logging-timing.md) | 提供结构化、分级的日志与计时功能，便于追踪流程运行状态。 |
 | [工具函数](utilities.md) | 跨平台路径拼接、编码检测、临时文件管理及其他辅助函数。 |
 
-[英文版](../../en/reference/index.md) | [文档首页](../index.md)
+---
+
+[English](../../en/reference/index.md) | [文档首页](../index.md)

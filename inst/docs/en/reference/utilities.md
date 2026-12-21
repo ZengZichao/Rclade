@@ -193,6 +193,10 @@ Lists the file extensions Rclade can currently read, grouped by category.
 get_supported_extensions()
 ```
 
+**Arguments:**
+
+None.
+
 **Value:**
 
 Named list of supported extensions by category.

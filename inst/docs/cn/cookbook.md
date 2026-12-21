@@ -104,3 +104,7 @@ save_session_info("session_info.txt")
 ```
 
 另见[参考手册索引](reference/index.md)。
+
+---
+
+[English](../en/cookbook.md) | [文档首页](index.md)

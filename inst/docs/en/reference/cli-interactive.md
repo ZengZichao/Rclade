@@ -57,6 +57,10 @@ Provides an interactive web interface for Rclade. Requires the shiny package.
 run_rclade_shiny()
 ```
 
+**Arguments:**
+
+None.
+
 **Value:**
 
 No return value, called for side effects (launches the Shiny web app, which blocks until the app is stopped).
