@@ -1,6 +1,6 @@
 ## CRAN submission comments for Rclade 1.1.6
 
-### Update to 1.1.5 (2026-11-03)
+### Update to 1.1.6 (2026-11-03)
 
 This is a regular update to the current CRAN version 1.1.5. It fixes label
 placement and HPD rendering, and adds one optional argument. No existing

@@ -107,3 +107,7 @@ Rscript -e 'Rclade::run_rclade_cli()' -- \
 
 - [示例集锦](cookbook.md) 获取更多复制即用配方。
 - [参考手册索引](reference/index.md) 查看每个函数。
+
+---
+
+[English](../en/tutorials.md) | [文档首页](index.md)

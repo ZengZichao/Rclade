@@ -5,6 +5,7 @@
 本模块包含以下函数：
 
 - [`plot_timetree`](#plot_timetree) — 绘制带地质时间轴与分类学折叠的系统发育时间树
+- [`rclade_options`](#rclade_options) — 构建可复用的 `plot_timetree()` 参数对象
 - [`batch_plot`](#batch_plot) — 批量绘制目录下所有树文件
 - [`save_timetree`](#save_timetree) — 将时间树图保存到文件
 - [`summarize_timetree`](#summarize_timetree) — 打印时间树图的摘要信息
@@ -183,6 +184,65 @@ plots <- plot_timetree("beast.trees", rank = "phylum", unit = "Ma",
 
 # 直接保存结果
 plot_timetree(example_tree, rank = "phylum", unit = "Ma", output = "output.pdf")
+```
+
+
+---
+
+## `rclade_options`
+
+**构建 `plot_timetree()` 的可复用参数对象**
+
+将常用绘图参数收集并校验为一个带 `"rclade_options"` 类的命名列表，供 `plot_timetree(opts = ...)` 复用。直接传给 `plot_timetree()` 的显式参数始终优先于 `opts` 中的值。
+
+**用法：**
+
+```r
+rclade_options(
+  rank = "none",
+  layout = "rectangular",
+  color_palette = "viridis",
+  taxonomy_format = "auto",
+  add_timescale = TRUE,
+  timescale_mode = "radial",
+  unit = NULL,
+  legend_position = "bottom",
+  line_width = 1,
+  show_tip_labels = FALSE,
+  width = 14,
+  height = 10,
+  ...
+)
+```
+
+**参数：**
+
+| 参数 | 说明 |
+|------|------|
+| `rank` | 字符。折叠阶元（如 `"phylum"`、`"class"`、`"none"`）。默认：`"none"`。 |
+| `layout` | 字符。布局：`"rectangular"` 或 `"circular"`。默认：`"rectangular"`。 |
+| `color_palette` | 字符。调色板名称（如 `"viridis"`、`"plasma"`、`"Set1"`）或颜色向量。默认：`"viridis"`。 |
+| `taxonomy_format` | 字符。分类标签格式：`"auto"`、`"GTDB"`、`"Silva"`、`"NCBI"`、`"custom_rank"`、`"custom_regex"`。默认：`"auto"`。 |
+| `add_timescale` | 逻辑值。是否添加地质时间轴。默认：`TRUE`。 |
+| `timescale_mode` | 字符。环形布局的时间轴模式，常用取值为 `"radial"`（默认）与 `"linear"`；构造函数同时接受 `"none"`、`"block"`、`"background"`。 |
+| `unit` | 字符或 `NULL`。枝长时间单位：`"Ma"`、`"Ga"` 或 `NULL`。`add_timescale = TRUE` 时必须显式指定；`NULL` 仅在 `add_timescale = FALSE` 时有效。默认：`NULL`。 |
+| `legend_position` | 字符。图例位置（如 `"bottom"`、`"right"`、`"none"`）。默认：`"bottom"`。 |
+| `line_width` | 数值。分支线宽。默认：`1`。 |
+| `show_tip_labels` | 逻辑值。是否显示末端标签。默认：`FALSE`。 |
+| `width` | 数值。输出宽度（英寸）。默认：`14`。 |
+| `height` | 数值。输出高度（英寸）。默认：`10`。 |
+| `...` | 其他具名参数，会原样并入选项列表（不做校验）。 |
+
+**返回值：**
+
+返回带 `"rclade_options"` 类的命名列表，可直接传给 `plot_timetree(opts = ...)`。
+
+**示例：**
+
+```r
+opts <- rclade_options(rank = "phylum", layout = "circular",
+                       color_palette = "plasma", add_timescale = TRUE)
+plot_timetree(example_tree, opts = opts, unit = "Ma")
 ```
 
 

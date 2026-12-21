@@ -65,3 +65,7 @@ p4 <- plot_timetree(example_tree, rank = "phylum", unit = "Ma", color_palette = 
 - Use the graphical app: [run_rclade_shiny](reference/cli-interactive.md)
 
 Next: read [Core concepts](core-concepts.md) to understand taxonomy formats, MRCA collapsing, and timescales.
+
+---
+
+[中文](../cn/getting-started.md) | [Documentation Home](index.md)

@@ -3,9 +3,10 @@
 [English](README.EN.md) | [中文](README.CN.md)
 
 <!-- badges: start -->
-[![R 包](https://img.shields.io/badge/R-%E5%8C%85-blue.svg)](https://www.r-project.org/)
-[![许可证: MIT](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.1.6-green.svg)]()
+[![R-CMD-check](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zengzichao/Rclade/actions/workflows/R-CMD-check.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1.6-green.svg)](https://github.com/zengzichao/Rclade/releases)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6553-970X)
 <!-- badges: end -->
 
 > **说明：** GitHub 仓库位于 https://github.com/zengzichao/Rclade，问题反馈请提交至 https://github.com/zengzichao/Rclade/issues。
@@ -13,7 +14,38 @@
 
 Rclade 提供单函数调用的大型系统发育树自动折叠与地质时间轴可视化流水线。专为**深时系统发育组学**和**微生物进化研究**设计，支持在地质时间轴（Ga/Ma）上可视化分类学关系，基于 GTDB、Silva 或 NCBI 分类系统自动折叠演化支（clade）。
 
+## 目录
+
+- [详细文档](#详细文档)
+- [功能特性](#功能特性)
+- [安装](#安装)
+- [流程概览](#流程概览)
+- [快速开始](#快速开始)
+- [支持的分类标签格式](#支持的分类标签格式)
+- [核心函数](#核心函数)
+- [指定演化支折叠](#指定演化支折叠)
+- [特殊祖先节点标识符](#特殊祖先节点标识符)
+- [多树文件处理](#多树文件处理)
+- [外部分类学文件](#外部分类学文件)
+- [树-序列交叉验证](#树-序列交叉验证)
+- [命令行参考](#命令行参考)
+- [`plot_timetree()` 参数表](#plot_timetree-参数表)
+- [输入/输出格式](#输入输出格式)
+- [标准合规](#标准合规)
+- [退出码](#退出码)
+- [故障排查](#故障排查)
+- [实时日志系统](#实时日志系统)
+- [自检模式](#自检模式)
+- [性能基准](#性能基准)
+- [依赖](#依赖)
+- [引用](#引用)
+- [贡献指南](#贡献指南)
+- [联系方式与维护者](#联系方式与维护者)
+- [许可证](#许可证)
+
 ## 详细文档
+
+文档体系的完整地图见根目录 [README.md](README.md)。
 
 在线 pkgdown 文档站（函数参考、文章、更新日志）由 `main` 分支自动构建：<https://zengzichao.github.io/Rclade>。
 
@@ -23,6 +55,8 @@ Rclade 提供单函数调用的大型系统发育树自动折叠与地质时间�
 - English documentation：[inst/docs/en/index.md](inst/docs/en/index.md)
 - 函数参考（中文）：[inst/docs/cn/reference/index.md](inst/docs/cn/reference/index.md)
 - Function reference (EN)：[inst/docs/en/reference/index.md](inst/docs/en/reference/index.md)
+- 文档目录说明：[inst/docs/README.md](inst/docs/README.md)
+- 更新日志：[NEWS.CN.md](NEWS.CN.md)
 
 ## 功能特性
 

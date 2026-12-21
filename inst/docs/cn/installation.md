@@ -83,3 +83,7 @@ run_rclade_selftest()
 ```
 
 若全部检查通过，即可开始使用。参见[入门指南](getting-started.md)。
+
+---
+
+[English](../en/installation.md) | [文档首页](index.md)

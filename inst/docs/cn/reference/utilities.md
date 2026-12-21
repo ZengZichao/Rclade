@@ -187,6 +187,10 @@ writeLines("(A:1,B:1);", tmp$path)
 get_supported_extensions()
 ```
 
+**参数：**
+
+无。
+
 **返回值：**
 
 返回按类别分组的支持扩展名具名列表。

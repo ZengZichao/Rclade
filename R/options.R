@@ -19,9 +19,10 @@
 #' @param layout Character. "rectangular" or "circular".
 #' @param color_palette Character. Palette name (e.g. "viridis", "plasma", "Set1").
 #' @param taxonomy_format Character. One of "auto", "GTDB", "Silva", "NCBI",
-#'   "embedded", "custom_regex".
+#'   "custom_rank", "custom_regex".
 #' @param add_timescale Logical. Whether to add a geological timescale.
-#' @param timescale_mode Character. "radial", "linear", "none".
+#' @param timescale_mode Character. "radial" (default), "linear", "none",
+#'   "block", or "background".
 #' @param unit Character or NULL. "Ma", "Ga", or NULL. Required when
 #'   add_timescale = TRUE (the pipeline aborts for NULL); NULL leaves native
 #'   units untouched and is only valid with add_timescale = FALSE.

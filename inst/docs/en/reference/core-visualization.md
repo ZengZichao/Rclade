@@ -5,6 +5,7 @@ Main functions for plotting, saving and summarizing phylogenetic timetrees.
 This module contains the following functions:
 
 - [`plot_timetree`](#plot_timetree) — Plot a phylogenetic tree with geological timescale and taxonomic collapsing
+- [`rclade_options`](#rclade_options) — Construct a reusable options object for `plot_timetree()`
 - [`batch_plot`](#batch_plot) — Batch plot timetrees from a directory of tree files
 - [`save_timetree`](#save_timetree) — Save a timetree plot to file
 - [`summarize_timetree`](#summarize_timetree) — Print a summary of a Rclade timetree plot
@@ -191,6 +192,68 @@ plots <- plot_timetree("beast.trees", rank = "phylum", unit = "Ma",
 
 # Save directly
 plot_timetree(example_tree, rank = "phylum", unit = "Ma", output = "output.pdf")
+```
+
+
+---
+
+## `rclade_options`
+
+Construct a reusable options object for `plot_timetree()`
+
+Collects and validates commonly used rendering parameters into a named list
+with class `"rclade_options"`, which can be passed to
+`plot_timetree(opts = ...)`. Explicit arguments passed directly to
+`plot_timetree()` always take precedence over values in `opts`.
+
+**Usage:**
+
+```r
+rclade_options(
+  rank = "none",
+  layout = "rectangular",
+  color_palette = "viridis",
+  taxonomy_format = "auto",
+  add_timescale = TRUE,
+  timescale_mode = "radial",
+  unit = NULL,
+  legend_position = "bottom",
+  line_width = 1,
+  show_tip_labels = FALSE,
+  width = 14,
+  height = 10,
+  ...
+)
+```
+
+**Arguments:**
+
+| Argument | Description |
+|----------|-------------|
+| `rank` | Character. Collapsing rank (e.g. `"phylum"`, `"class"`, `"none"`). Default: `"none"`. |
+| `layout` | Character. Layout: `"rectangular"` or `"circular"`. Default: `"rectangular"`. |
+| `color_palette` | Character. Palette name (e.g. `"viridis"`, `"plasma"`, `"Set1"`) or a color vector. Default: `"viridis"`. |
+| `taxonomy_format` | Character. Taxonomy label format: `"auto"`, `"GTDB"`, `"Silva"`, `"NCBI"`, `"custom_rank"`, `"custom_regex"`. Default: `"auto"`. |
+| `add_timescale` | Logical. Whether to add a geological timescale. Default: `TRUE`. |
+| `timescale_mode` | Character. Timescale mode for circular layouts; commonly `"radial"` (default) or `"linear"`. The constructor also accepts `"none"`, `"block"`, and `"background"`. |
+| `unit` | Character or `NULL`. Time unit of edge lengths: `"Ma"`, `"Ga"`, or `NULL`. Required when `add_timescale = TRUE`; `NULL` is only valid with `add_timescale = FALSE`. Default: `NULL`. |
+| `legend_position` | Character. Legend placement (e.g. `"bottom"`, `"right"`, `"none"`). Default: `"bottom"`. |
+| `line_width` | Numeric. Branch line width. Default: `1`. |
+| `show_tip_labels` | Logical. Whether to display tip labels. Default: `FALSE`. |
+| `width` | Numeric. Output width in inches. Default: `14`. |
+| `height` | Numeric. Output height in inches. Default: `10`. |
+| `...` | Additional named parameters to include in the options list (passed through without validation). |
+
+**Value:**
+
+A named list of class `"rclade_options"` suitable for `plot_timetree(opts = ...)`.
+
+**Examples:**
+
+```r
+opts <- rclade_options(rank = "phylum", layout = "circular",
+                       color_palette = "plasma", add_timescale = TRUE)
+plot_timetree(example_tree, opts = opts, unit = "Ma")
 ```
 
 

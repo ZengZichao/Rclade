@@ -68,3 +68,7 @@ When labels are incomplete or missing taxonomy, supply a two-column file (column
 
 - [Tutorials](tutorials.md) for end-to-end workflows.
 - [Reference index](reference/index.md) for every function.
+
+---
+
+[中文](../cn/core-concepts.md) | [Documentation Home](index.md)

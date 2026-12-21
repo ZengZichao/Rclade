@@ -86,3 +86,7 @@ run_rclade_selftest()
 ```
 
 If all checks pass, you are ready to go. See [Getting started](getting-started.md).
+
+---
+
+[中文](../cn/installation.md) | [Documentation Home](index.md)

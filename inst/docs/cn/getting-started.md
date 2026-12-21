@@ -65,3 +65,7 @@ p4 <- plot_timetree(example_tree, rank = "phylum", unit = "Ma", color_palette = 
 - 使用图形界面：[run_rclade_shiny](reference/cli-interactive.md)
 
 下一步：阅读[核心概念](core-concepts.md)，理解分类格式、MRCA 折叠与时间轴。
+
+---
+
+[English](../en/getting-started.md) | [文档首页](index.md)

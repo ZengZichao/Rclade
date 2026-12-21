@@ -35,3 +35,7 @@ Set `multi_tree_mode` to `"first"`, `"last"`, `"random"`, or `"all"` (or `"split
 
 **Where are the Chinese docs?**
 Chinese documentation lives under `inst/docs/cn/`; the entry point is [inst/docs/cn/index.md](../cn/index.md).
+
+---
+
+[中文](../cn/faq.md) | [Documentation Home](index.md)

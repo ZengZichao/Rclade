@@ -1,4 +1,8 @@
-# Rclade 1.1.6 (2026-11-02)
+# Rclade News (English)
+
+[English](NEWS.EN.md) | [中文](NEWS.CN.md)
+
+## Rclade 1.1.6 (2026-11-02)
 
 Label placement, HPD rendering and a new option for labelling without collapsing.
 
@@ -20,7 +24,7 @@ Label placement, HPD rendering and a new option for labelling without collapsing
   `groups` without collapsing them, keeping every terminal branch expanded.
 * `annotate_clade()` gains `hjust` so callers can right-align wide labels.
 
-# Rclade 1.1.5 (2026-09-15, CRAN Resubmission)
+## Rclade 1.1.5 (2026-09-15, CRAN Resubmission)
 
 CRAN resubmission. Addresses the three issues raised by the CRAN
 reviewer for 1.1.4:
@@ -44,7 +48,7 @@ reviewer for 1.1.4:
 No changes to package behaviour, exports, or test outcomes relative
 to 1.1.4.
 
-# Rclade 1.1.4 (2026-09-08, CRAN Resubmission)
+## Rclade 1.1.4 (2026-09-08, CRAN Resubmission)
 
 CRAN resubmission. Fixes the 2 WARNINGs and 1 NOTE reported by the
 CRAN incoming pre-test for 1.1.3:
@@ -62,7 +66,7 @@ CRAN incoming pre-test for 1.1.3:
 
 No changes to package code, exports, or behaviour relative to 1.1.3.
 
-# Rclade 1.1.3 (2026-09-07, CRAN Resubmission)
+## Rclade 1.1.3 (2026-09-07, CRAN Resubmission)
 
 CRAN resubmission. Fixes the issue raised by the CRAN reviewer
 (Uwe Ligges) for 1.1.2:
@@ -76,7 +80,7 @@ CRAN resubmission. Fixes the issue raised by the CRAN reviewer
 
 No changes to package code, exports, or behaviour relative to 1.1.2.
 
-# Rclade 1.1.2 (2026-09-04, CRAN Resubmission)
+## Rclade 1.1.2 (2026-09-04, CRAN Resubmission)
 
 CRAN resubmission. Fixes the two NOTEs reported by the win-builder
 incoming pre-test for 1.1.1:
@@ -93,7 +97,7 @@ incoming pre-test for 1.1.1:
 
 No changes to package code, exports, or behaviour relative to 1.1.1.
 
-# Rclade 1.1.1 (2026-09-03, CRAN Resubmission)
+## Rclade 1.1.1 (2026-09-03, CRAN Resubmission)
 
 CRAN resubmission addressing all reviewer issues from the 1.0.0 review.
 
@@ -108,11 +112,11 @@ CRAN resubmission addressing all reviewer issues from the 1.0.0 review.
   `summarize_multi_trees()` for suppressible console output.
 * Resolved `try-error in functionTree()` by converting examples.
 
-# Rclade 1.1.0 (2026-08-26, Revision Release)
+## Rclade 1.1.0 (2026-08-26, Revision Release)
 
 Fixes required by the pre-submission independent review (2026-08-24).
-Contains one user-visible behavior change. See NEWS.md for the full entry
-(and NEWS.CN.md for the Chinese edition); summary:
+Contains one user-visible behavior change. See [NEWS.md](NEWS.md) for the full entry
+(and [NEWS.CN.md](NEWS.CN.md) for the Chinese edition); summary:
 
 * **BREAKING**: `unit` is now required when `add_timescale = TRUE` (the
   silent `Ga` default that multiplied edge lengths by 1000 is removed);
@@ -128,7 +132,7 @@ Contains one user-visible behavior change. See NEWS.md for the full entry
 * **Honest CI description**: `deps-smoke` does not verify DESCRIPTION lower
   bounds; coverage is a monitoring metric, not an enforced gate.
 
-# Rclade 1.0.2 (2026-08-22)
+## Rclade 1.0.2 (2026-08-22)
 
 * **Refreshed benchmark results**: all benchmarks were re-run against the
   v1.0.1 code base (which includes the 2026-08-16 Newick bracket-balance
@@ -145,7 +149,7 @@ Contains one user-visible behavior change. See NEWS.md for the full entry
 * No changes to package code relative to 1.0.1; DESCRIPTION and
   `.zenodo.json` versions bumped for archival.
 
-# Rclade 1.0.1 (2026-08-21)
+## Rclade 1.0.1 (2026-08-21)
 
 * **Evaluation data**: adds the `evaluation/` directory with real-data
   parsing-accuracy results (`parsing_accuracy_real_data.csv`; complete GTDB
@@ -157,9 +161,9 @@ Contains one user-visible behavior change. See NEWS.md for the full entry
   `.Rbuildignore`; DESCRIPTION and `.zenodo.json` versions bumped for
   archival.
 
-# Rclade 1.0.0 (2026-07-09, First Stable Release)
+## Rclade 1.0.0 (2026-07-09, First Stable Release)
 
-## Robustness and rendering fixes (2026-08-16, released in Rclade 1.0.1)
+### Robustness and rendering fixes (2026-08-16, released in Rclade 1.0.1)
 
 * **Collapse-triangle alignment**: collapse triangles were horizontally offset from their clades when *every* tip was collapsed (e.g. all phyla at once). `revts()` was applied a second time after collapse; with all tips collapsed away, `max(x)` is the shallowest MRCA instead of 0, shifting the whole tree while the fixed-coordinate triangle polygons stayed behind. Vertical positions were unaffected. `revts()` is now applied exactly once; triangle apexes align with their MRCA again.
 * **Long-label guard**: Newick labels longer than 500 characters are truncated to 400 characters + `_RCLADE_TRUNC` (with a warning) before parsing, because ape 5.8.1's Newick parser aborts the whole R process (glibc "stack smashing detected", exit 134) on labels longer than ~512 characters on Linux. Documented in `read_tree_auto()` and `plot_timetree()`; notes added to README (EN/CN).
@@ -168,11 +172,11 @@ Contains one user-visible behavior change. See NEWS.md for the full entry
 * **CI/docs**: pkgdown site now builds and deploys (dataset topics indexed, site URL in DESCRIPTION, write permission granted); codecov upload failures no longer fail R-CMD-check (no token configured); the bilingual FAQ claim of "52 exported functions" corrected to 26.
 * **`theme_timetree()` now returns a list**: the return value changed from a single ggplot2 theme object to `list(theme, coord)` where `coord` carries `clip = "off"` (breaking change for direct callers: use `p + th$theme`, then `add_clip_off(p, layout)` for clipping control). The rendering pipeline no longer adds the returned coord unconditionally — `add_clip_off()` applies `coord_polar(...)` (circular) or `coord_cartesian(clip = "off")` (rectangular) only when no timescale coordinate is present, preventing the coordinate from overwriting the polar / deeptime geo coordinate systems (T05).
 
-## Clean redistribution (2026-08-13)
+### Clean redistribution (2026-08-13)
 
 * Removed all bundled third-party reference data (`data-external/` and GTDB reference files under `inst/extdata/`) and GTDB-dependent scripts/tests (`scripts/extract_gtdb_node_taxonomy.R`, `scripts/benchmark_bac120_subsample.R`, `scripts/evaluate_parsing_real_data.R`, `scripts/benchmark_real_session.R`, `tests/testthat/external/`); updated README, CITATION, THIRDPARTY, cran-comments, CI workflow, and vignettes to drop bundled GTDB references; renamed format-specific benchmark helpers to format-neutral names.
 
-## License and attribution compliance (2026-08-04, Rclade 1.0.1)
+### License and attribution compliance (2026-08-04, Rclade 1.0.1)
 
 * **License corrections**: the deeptime license was incorrectly listed as
   "MIT" in the logo, CLI help, and README files; it is actually GPL (>= 3).
@@ -194,7 +198,7 @@ Contains one user-visible behavior change. See NEWS.md for the full entry
 * **Copyright headers**: all R source files now carry a copyright and license
   notice at the top of each file.
 
-## Manuscript-review hardening (2026-08-03, Rclade 1.0.1)
+### Manuscript-review hardening (2026-08-03, Rclade 1.0.1)
 
 Addresses the editor/reviewer pass over the 1.0.0 manuscript (real-data
 parsing evaluation, unified benchmark protocol):
@@ -217,7 +221,7 @@ parsing evaluation, unified benchmark protocol):
   at every scale; fixes a fragile `regexpr()` construct in
   `baseline_manual_workflow.R`.
 
-## Remediation round 2 (2026-08-01, Rclade 1.0.1)
+### Remediation round 2 (2026-08-01, Rclade 1.0.1)
 
 Addresses the remaining items from the Rclade v1.0.0 revision plan:
 
@@ -239,7 +243,7 @@ Addresses the remaining items from the Rclade v1.0.0 revision plan:
   README (CN/EN) adds lockfile reproducibility guidance; `tests/functional/`
   test IDs and comments fully translated to English.
 
-## Post-review hardening (2026-07-30, Rclade 1.0.1)
+### Post-review hardening (2026-07-30, Rclade 1.0.1)
 
 A structured editor-style review of the 1.0.0 manuscript and codebase was
 fully addressed (see the Rclade v1.0.0 editor review report in the project workspace).
@@ -274,7 +278,7 @@ User-visible changes:
   and a declared-minimum-dependencies job was added; codecov.yml uses the
   standard flags + status schema.
 
-## Overview
+### Overview
 
 First stable release. Consolidates the 0.2.0 development series into a formal release and aligns the manuscript with the project code:
 
@@ -284,13 +288,13 @@ First stable release. Consolidates the 0.2.0 development series into a formal re
 * Cleaned junk files from the project code (`.DS_Store`, `tests/testthat/_problems/`, `tests/functional/output/`, empty directories).
 * Fixed path references, version wording, and bibliography citations in the manuscript.
 
-## Project Housekeeping
+### Project Housekeeping
 
 * Removed inconsistent `benchmark_results/benchmark_synthetic.csv`; kept the combined benchmark data actually cited in the manuscript.
 * Added `v4_config.yaml` (based on `config.example.yaml`) so the config example referenced in the manuscript exists.
 * Ensured test outputs and debug artifacts are excluded from the package via `.Rbuildignore` / `.gitignore`.
 
-## Compatibility and Documentation Fixes
+### Compatibility and Documentation Fixes
 
 * Fixed the geological timescale not rendering under ggplot2 4.x: `coord_geo` / `coord_geo_radial` are now applied with `clip = "off"` and are no longer overwritten by `coord_cartesian` when a timescale is enabled.
 * Regenerated roxygen documentation (`man/*.Rd`) to remove function-signature vs. help-page mismatches (codoc).
@@ -299,9 +303,9 @@ First stable release. Consolidates the 0.2.0 development series into a formal re
 
 ---
 
-# Rclade 0.2.0.9000 (Development)
+## Rclade 0.2.0.9000 (Development)
 
-## Bug Fixes
+### Bug Fixes
 
 * **Circular layout rendering direction corrected (2026-07-25)**: The `coord_polar` parameters in `add_clip_off()` for the circular branch (`start=0, direction=1`) did not match ggtree's native circular layout (`start=-π/2, direction=-1`), causing circular trees to be mirror-flipped relative to `ggtree(layout="circular")`. Now fixed to `coord_polar(theta="y", start=-pi/2, direction=-1, clip="off")`.
 * **Geological timescale ylim buffer increased (2026-07-25)**: `add_geo_timescale()` y_max buffer increased from 2% to 8% (that 8% buffer was later reduced back to 1%: rectangular layouts now use a 1% `y_max` buffer and circular label offset 1.5%, see `R/timescale.R`), and `theme_timetree()` top margin increased from 5pt to 20pt, preventing collapsed-triangle vertices from being clipped.
@@ -355,7 +359,7 @@ First stable release. Consolidates the 0.2.0 development series into a formal re
 * **KN-004 ~ KN-010**: Fixed propagation/implementation of `--skip_length_check`, `--mol_type`, `--taxonomy_source_priority`, `--taxonomy_table_sep`, `--multi_tree_mode ask`, `--taxonomy_delimiter_mode greedy/segment`, `--low_memory`, and `--ignore_malformed`
 * **KN-001 (partial)**: Added `inst/bin/rclade` shell wrapper script to correctly propagate SIGINT as exit code 130 in terminal sessions; `run_rclade_cli()` now uses `tryCatch` to catch interrupts and should also return 130
 
-## Development-spec alignment fixes (2026-07-02)
+### Development-spec alignment fixes (2026-07-02)
 
 Aligned with the "Development Requirements - General" spec document; backfilled the following missing capabilities:
 
@@ -368,18 +372,18 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **§15 Error message [MODULE/FUNCTION] format**: logger's `log_message()` and all public log functions (`log_info`/`log_warning`/`log_error`/`log_debug`/`log_critical`) gained an optional `.module` argument that inserts a `[MODULE/FUNCTION]` tag. Key `stop()` and `log_warning`/`log_error` calls now carry source tags (e.g., `[validate-deep/check_name_safety]`, `[compute-mrca/compute_mrca_map]`).
 * **Documentation sync**: README.CN.md / README.EN.md / man/*.Rd all updated to document the new features.
 
-# Rclade 0.2.0 (2026-06-12)
+## Rclade 0.2.0 (2026-06-12)
 
-## New Features
+### New Features
 
-### Multi-tree Handling
+#### Multi-tree Handling
 
 * **Intelligent multi-tree detection**: Automatically detects files containing multiple trees
 * **User-controlled behavior**: When multiple trees are detected, stops with informative error asking user to specify handling mode
 * **Flexible options**: `--tree_index N` for specific tree, `--multi_tree_mode` for batch processing (first/last/random/all)
 * **Batch output**: When using `--multi_tree_mode all`, output files are automatically suffixed with tree index
 
-### Enhanced Input Validation
+#### Enhanced Input Validation
 
 * **Deep Newick syntax validation**: Bracket balance, negative branch length detection (CRITICAL), empty node names, duplicate node names, semicolon terminator check
 * **Deep tree structure validation**: Self-loop detection, multi-root detection, negative branch lengths (CRITICAL, terminates), empty tip labels, duplicate tip labels, edge matrix consistency
@@ -387,7 +391,7 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Sequence file validation**: FASTA/FASTQ format detection, duplicate ID check (ERROR, terminates), alphabet auto-detection (DNA/RNA/protein), invalid character localization (line numbers), alignment length consistency check
 * **Format auto-detection**: Detects tree format (Newick/Nexus/BEAST) and sequence format (FASTA/FASTQ) by extension and content
 
-### Dual-format Taxonomy Parsing
+#### Dual-format Taxonomy Parsing
 
 * **Format A (embedded)**: `_d_Bacteria_p_Cyanobacteriota_...` with `_X_` delimiters
 * **Format B (semicolon-delimited)**: `d__Bacteria;p__Cyanobacteriota;...` with `X__` prefixes
@@ -395,7 +399,7 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Missing value handling**: `s__` (empty species) parsed as NA with DEBUG logging; missing levels handled gracefully
 * **Configurable taxonomy levels**: Supports extended ranks (kingdom `_k_`, subspecies `_ss_`) via `--taxonomy_levels`
 
-### Cross-platform and Encoding Robustness
+#### Cross-platform and Encoding Robustness
 
 * **Explicit UTF-8**: All file read/write uses `encoding="UTF-8"`, with fallback and WARNING on encoding issues
 * **BOM handling**: Detects and removes UTF-8 BOM markers
@@ -403,7 +407,7 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Newline normalization**: All line endings normalized to Unix style (`\n`)
 * **Managed temp files**: `managed_tempfile()` and `managed_tempdir()` with automatic cleanup
 
-### Graceful Interrupt Handling
+#### Graceful Interrupt Handling
 
 * **SIGINT (Ctrl+C) support**: Catches interrupt signals, reports progress, cleans up resources
 * **Progress reporting**: On interrupt, shows completed/total items and elapsed time
@@ -411,14 +415,14 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Batch mode**: `batch_with_interrupt()` provides graceful termination for multi-tree processing
 * **Exit code**: Returns exit code 130 on user interrupt (standard Unix convention)
 
-### Adversarial Input Protection
+#### Adversarial Input Protection
 
 * **Malicious symbol injection**: Detects control characters (`\x00-\x1f`) and Unicode BiDi markers (`\u202E` etc.) in node names, rejects with ERROR
 * **Zero-width character detection**: Warns about zero-width spaces (`\u200B`) and similar invisible characters
 * **Circular dependency detection**: Identifies cycles in taxonomy tables (e.g., d__A;p__B with d__B;p__A)
 * **Empty file rejection**: CRITICAL error and termination for 0-byte tree/sequence files
 
-### Real-time Logging System
+#### Real-time Logging System
 
 * **Timestamped output**: Every log message includes timestamp and elapsed time
 * **Step tracking**: Shows progress as [step/total] for multi-step operations
@@ -426,7 +430,7 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Plain text output**: No ANSI colors or special Unicode characters
 * **Performance timers**: Built-in timer functions for benchmarking
 
-### Enhanced CLI Interface
+#### Enhanced CLI Interface
 
 * **Standard argument parsing**: Uses optparse library for robust argument handling
 * **Complete help system**: -h/--help outputs all parameters, defaults, and usage examples
@@ -434,43 +438,43 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Parameter validation**: Input file existence check, enum value validation, numeric range checks
 * **Detailed error messages**: Clear error messages for invalid parameters
 
-### External Taxonomy File Support
+#### External Taxonomy File Support
 
 * **File-based taxonomy**: Read taxonomy from external TSV/CSV files
 * **Priority control**: Choose whether file taxonomy overrides or supplements label parsing
 * **Quality reporting**: Extended `summarize_taxonomy_quality_with_file()` function
 
-### Special Ancestral Node Identifiers
+#### Special Ancestral Node Identifiers
 
 * **LUCA**: Last Universal Common Ancestor (MRCA of Bacteria and Archaea)
 * **LACA**: Last Archaeal Common Ancestor
 * **LBCA**: Last Bacterial Common Ancestor
 * **Monophyly checking**: Verify if these groups are monophyletic
 
-### Monophyly Validation
+#### Monophyly Validation
 
 * **Automatic monophyly check**: When collapsing by taxonomic rank, each group is checked for monophyly before collapse
 * **Non-monophyletic groups skipped**: Groups that are not monophyletic are skipped with informative warnings
 * **Outsider identification**: Warning messages include the number and names of outsider tips in the MRCA clade
 
-## Improvements
+### Improvements
 
 * **ASCII art logo**: Stylized logo displayed at startup (no Unicode/emoji)
 * **Better error messages**: More informative error messages for multi-tree files
 * **CLI enhancements**: New command-line options for multi-tree handling and log level control
 * **Example tree improvements**: Example tree now has proper monophyletic groups at all taxonomic levels
 
-## Bug Fixes
+### Bug Fixes
 
 * Fixed multi-tree handling to properly interrupt and request user specification
 * Fixed the CLI `--help`/`--version` handlers calling `stop()` and terminating the R process; they now return an exit code normally
 * Suppressed the `Invalid edge matrix` warnings emitted by `tidytree::as_tibble()`
 
-## Newly Exported Functions
+### Newly Exported Functions
 
 * `detect_taxonomy_format()`: detects taxonomy label formats (GTDB/Silva/NCBI/embedded); now exported so it can be called directly
 
-## Dependencies
+### Dependencies
 
 **Required**: ape (>= 5.0), ggtree (>= 4.0.0), deeptime (>= 1.0), ggplot2 (>= 3.5), stringr (>= 1.5), tidytree (>= 0.4)
 
@@ -478,11 +482,11 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 
 ---
 
-# Rclade 0.1.0 (2026-05-07)
+## Rclade 0.1.0 (2026-05-07)
 
-## Initial Release
+### Initial Release
 
-### Core Features
+#### Core Features
 
 * **Automatic taxonomy label parsing**: Supports GTDB, Silva, NCBI, custom_rank, and custom_regex formats
 * **Batch clade collapsing**: Nesting-aware depth-first ordering with automatic conflict detection
@@ -490,7 +494,7 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Smart legend layout**: Auto-adjusting rows/columns for any number of groups
 * **Color-blind-safe palettes**: Default viridis palette with fallback chain (viridis -> hcl.colors -> rainbow)
 
-### Visualization Features
+#### Visualization Features
 
 * **Node support value display**: Compatible with BEAST2/IQ-TREE posterior/bootstrap values
 * **HPD interval visualization**: Highest Posterior Density range display
@@ -498,28 +502,28 @@ Aligned with the "Development Requirements - General" spec document; backfilled 
 * **Publication-ready theme**: Custom `theme_timetree()` for high-quality output
 * **Multiple layouts**: Rectangular and circular tree layouts
 
-### Input/Output
+#### Input/Output
 
 * **Multiple input formats**: Newick (.nwk/.tre), Nexus (.nexus/.nex), treedata objects
 * **Multiple output formats**: PDF, PNG, TIFF, SVG, EPS
 * **Batch processing**: Process entire directories with progress tracking
 
-### User Interfaces
+#### User Interfaces
 
 * **CLI interface**: Full-featured command-line interface via optparse
 * **Shiny web interface**: Interactive web-based visualization
 
-### Quality & Reproducibility
+#### Quality & Reproducibility
 
 * **Input validation**: Comprehensive parameter checking and unit sanity tests
 * **Session info export**: `save_session_info()` for reproducibility
 * **Taxonomy quality report**: `summarize_taxonomy_quality()` for label parsing diagnostics
 
-## Known Limitations
+### Known Limitations
 
 * NCBI taxonomy parsing uses position-based rank mapping, which may produce offsets in non-standard lineages
 
-## Dependencies
+### Dependencies
 
 **Required**: ape (>= 5.0), ggtree (>= 4.0.0), deeptime (>= 1.0), ggplot2 (>= 3.5), stringr (>= 1.5), tidytree (>= 0.4)
 

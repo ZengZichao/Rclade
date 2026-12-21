@@ -68,3 +68,7 @@ Rclade 理解生命的祖先节点：
 
 - [教程](tutorials.md) 了解端到端工作流。
 - [参考手册索引](reference/index.md) 查看每个函数。
+
+---
+
+[English](../en/core-concepts.md) | [文档首页](index.md)
